@@ -1,0 +1,63 @@
+{
+  "TaskName": "neurofeedback",
+  "SamplingFrequency": 10.0,
+  "NIRSChannelCount": 44,
+  "NIRSSourceOptodeCount": 44,
+  "NIRSDetectorOptodeCount": 44,
+  "RecordingDuration": 60096.3,
+  "RecordingType": "continuous",
+  "Manufacturer": "Hitachi",
+  "ManufacturersModelName": "ETG-4000",
+  "FactsProvenance": {
+    "hb_unit": {
+      "Value": "mM*mm",
+      "Confidence": "stated",
+      "Source": "release README.pdf (DANS doi:10.17026/dans-xrk-hnhb)",
+      "Quote": "Each column of the data represents one sampling point (10Hz) of oxygenated hemoglobin, with amplitude in mmol*mm relative to the pre-measurement baseline.",
+      "Note": "mmol*mm = mM*mm (concentration change x optical path length, Hitachi ETG-4000 output); written as channels.tsv unit mM.mm, values as released"
+    },
+    "sampling_frequency": {
+      "Value": 10,
+      "Confidence": "stated",
+      "Source": "release README.pdf; Hudak et al. 2018 PLoS ONE 13(8):e0200931, doi:10.1371/journal.pone.0200931 (draft copy in the release)",
+      "Quote": "Each column of the data represents one sampling point (10Hz) || Sampling rate was set to 10 Hz."
+    },
+    "device": {
+      "Value": "Hitachi ETG-4000",
+      "Confidence": "stated",
+      "Source": "release README.pdf; Hudak et al. 2018 doi:10.1371/journal.pone.0200931",
+      "Quote": "recorded from Hitachti's ETG-4000 Continuous Wave NIRS machine || fNIRS feedback was recorded by means of the ETG-4000, continuous wave system (Hitachi Medical Co., Japan)"
+    },
+    "wavelengths": {
+      "Value": [
+        695,
+        830
+      ],
+      "Confidence": "device-spec",
+      "Source": "Scholkmann et al. 2014 NeuroImage 85:6-27 Table 1 (compiled from company websites), https://www.zora.uzh.ch/server/api/core/bitstreams/06118426-c9d5-412c-ad3f-fc27b26ab993/content ; https://www.hitachi-medical-systems.eu/products-and-services/optical-topography/etg-4100/etg-4100.html",
+      "Quote": "D5 | ETG-4000 | (Hitachi), Japan | 10 | 18 | 8 | f | 20/30 | Laser | 695, 830 | APD | Raw || Light source: Laser diodes of two wavelengths (695nm and 830 nm)",
+      "Note": "nominal ETG-4000 wavelengths; neither the release nor the paper states them; the release holds O2Hb only"
+    },
+    "channel_kinds": {
+      "Value": "HbO only (44 channels) + trigger column",
+      "Confidence": "stated",
+      "Source": "release README.pdf",
+      "Quote": "the first 22 rows of which contain the raw NIRS data ... from the left-hemisphere probset. The second 22 rows contain the data from the right-hemisphere probeset. Each column of the data represents one sampling point (10Hz) of oxygenated hemoglobin ... The 45th row contains the triggers at each sampling point."
+    },
+    "layout": {
+      "Value": "two 3x5 probesets (8 emitters, 7 detectors, 22 channels each; left = channels 1-22, right = channels 23-44)",
+      "Confidence": "paper",
+      "Source": "Hudak et al. 2018 doi:10.1371/journal.pone.0200931 Methods; release README.pdf section 3",
+      "Quote": "we used two 3×5 optode probesets (consisting of respectively seven photodetectors and eight light emitters) resulting in 22 channels per probeset and a total amount of 44 channels || PS1 is the left hemisphere (the first 22 channels in the subject files) and PS2 is the right hemisphere (the second 22 channels)."
+    },
+    "path_length": {
+      "Value": {
+        "sd_distance_mm": 30,
+        "dpf": null
+      },
+      "Confidence": "paper",
+      "Source": "Hudak et al. 2018 doi:10.1371/journal.pone.0200931",
+      "Quote": "The interoptode distance was 3 cm."
+    }
+  }
+}

@@ -1,0 +1,81 @@
+# Functional near-infrared spectroscopy Neurofeedback in ADHD
+
+Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+
+## Source
+
+- Repository: dataverse (doi:10.17026/dans-xrk-hnhb)
+- Dataset DOI: https://doi.org/10.17026/dans-xrk-hnhb
+- URL: https://lifesciences.datastations.nl/citation?persistentId=doi:10.17026/DANS-XRK-HNHB
+- Creators (repository metadata): Hudak, J.P.
+- Publication year: 2018
+- Licence stated by the source: CC0-1.0
+- Associated paper: doi:10.1371/journal.pone.0200931 (Functionally disconnected: A look at how study design influences neurofeedback data and mechanisms in attention-deficit/hyperactivity disorder) [repository metadata (unknown)]
+
+## Contents of this copy
+
+- Recordings converted: 19 of 19 selected (table files in the release); subjects: 19; total duration: 311.751 h.
+- fNIRS recording files found by the census, by format: {'table': 19}. Only the table files were converted.
+- Other files in the release, not converted (file type: count, from the census inventory): {'xml': 4, 'pdf': 2, '': 1}. They stay available from the source repository.
+- PS1.txt / PS2.txt (MNI coordinates of the 22 channel midpoints of the left / right probeset), PS1_anatomy.txt / PS2_anatomy.txt (most probable Brodmann area per channel), README.pdf, draft_paper_functionally_disconnected.pdf and the DANS easy-migration.zip metadata are not converted.
+- Tasks (BIDS task labels): neurofeedback.
+- Device (census): Hitachi ETG-4000.
+- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWHBO': 836}. channels.tsv units are n/a unless the SNIRF file states a dataUnit or the Data provenance section below gives the unit.
+
+## Participants
+
+- participants.tsv lists the 19 converted subjects. Only participant_id is given as a column; see the notes below for what the release states about the participants.
+- 19 adults with ADHD (combined subtype) who completed 30 fNIRS neurofeedback sessions (Hudak et al. 2018). Group summary only (README.pdf): age M = 30.37 years, SD = 9.25; 6 female; 7 prescribed methylphenidate.
+
+## Conversion
+
+- signal tables were written to SNIRF 1.1. Hemoglobin columns became processed channels (SNIRF dataType 99999 with dataTypeLabel HbO/HbR; BIDS types NIRSCWHBO/NIRSCWHBR); values are unchanged. The tables carry no probe pair list, so source/detector indices are the channel numbers of the export (S<k>_D<k>), not optode identities; no positions are stored (optodes n/a). Event codes from the marker (or Task) column became stim groups.
+- Each subject file sub<N>.txt is a comma-separated table without header, one row per sample at 10 Hz and 45 columns: columns 1-22 hold oxygenated hemoglobin (O2Hb) of the left-hemisphere probeset (PS1 CH1-CH22), columns 23-44 O2Hb of the right-hemisphere probeset (PS2 CH1-CH22) and column 45 the trigger code (README.pdf: "the first 22 rows of which contain the raw NIRS data ... from the left-hemisphere probset. The second 22 rows contain the data from the right-hemisphere probeset ... The 45th row contains the triggers"; the README calls the sample axis 'columns', the files store samples as rows). Converted channel k (S<k>_D<k>) is table column k: k = 1-22 is left CH k, k = 23-44 is right CH k-22. All 30 neurofeedback sessions of a subject were concatenated by the depositors into one file (README: "All 30 sessions of NF were concatenated into single files for convenience"); the session boundaries are not marked, so each subject has one run of about 16 h.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
+- 0 of 19 converted files open with mne.io.read_raw_snirf (MNE-Python).
+- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
+- Notes from the readers: hemoglobin values are in mM.mm (concentration x path length) as released (stated by the data release (release README.pdf (DANS doi:10.17026/dans-xrk-hnhb))); SNIRF dataUnit left out because SNIRF/MNE have no such unit; channels.tsv units states it; probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from from the device specification, not the dataset (Scholkmann et al. 2014 NeuroImage 85:6-27 Table 1 (compiled from company websites), https://www.zora.uzh.ch/server/api/core/bitstreams/06118426-c9d5-412c-ad3f-f); signal table without a probe layout: source/detector indices are the table channel numbers; stimulus names mapped to one spelling per trigger code (dataset config trial_type_map); the last table row has 29 of 45 fields (the source file ends inside that row); it is not converted; time = sample index / 10 Hz (release README.pdf: "Each column of the data represents one sampling point (10Hz) of oxygenated hemoglobin"; Hudak et al. 2018 PLoS ONE doi:10.1371/journal.pone.0200931 Methods: "Sampling rate was set to 10 Hz.").
+
+## Data provenance
+
+Acquisition facts that the recording files do not state, with where each value comes from. Confidence: stated (the release), paper (associated paper), device-spec (manufacturer specification of the named model), software-convention (documented export convention of the software that wrote the files), derived-from-data (a test on the data).
+
+| Fact | Value | Source | Quote | Confidence |
+|---|---|---|---|---|
+| Hemoglobin unit | mM*mm | release README.pdf (DANS doi:10.17026/dans-xrk-hnhb) | Each column of the data represents one sampling point (10Hz) of oxygenated hemoglobin, with amplitude in mmol*mm relative to the pre-measurement baseline. | stated |
+| Sampling frequency (Hz) | 10 | release README.pdf; Hudak et al. 2018 PLoS ONE 13(8):e0200931, doi:10.1371/journal.pone.0200931 (draft copy in the release) | Each column of the data represents one sampling point (10Hz) // Sampling rate was set to 10 Hz. | stated |
+| Device | Hitachi ETG-4000 | release README.pdf; Hudak et al. 2018 doi:10.1371/journal.pone.0200931 | recorded from Hitachti's ETG-4000 Continuous Wave NIRS machine // fNIRS feedback was recorded by means of the ETG-4000, continuous wave system (Hitachi Medical Co., Japan) | stated |
+| Wavelengths (nm) | 695, 830 | Scholkmann et al. 2014 NeuroImage 85:6-27 Table 1 (compiled from company websites), https://www.zora.uzh.ch/server/api/core/bitstreams/06118426-c9d5-412c-ad3... | D5 / ETG-4000 / (Hitachi), Japan / 10 / 18 / 8 / f / 20/30 / Laser / 695, 830 / APD / Raw // Light source: Laser diodes of two wavelengths (695nm and 830 nm) | device-spec |
+| Channel kinds | HbO only (44 channels) + trigger column | release README.pdf | the first 22 rows of which contain the raw NIRS data ... from the left-hemisphere probset. The second 22 rows contain the data from the right-hemisphere probeset. Each column of the data represents one sampling point (10Hz) of oxygenated hemoglobin ... The 45th row contains the triggers at each sampling point. | stated |
+| Channel layout | two 3x5 probesets (8 emitters, 7 detectors, 22 channels each; left = channels... | Hudak et al. 2018 doi:10.1371/journal.pone.0200931 Methods; release README.pdf section 3 | we used two 3×5 optode probesets (consisting of respectively seven photodetectors and eight light emitters) resulting in 22 channels per probeset and a total amount of 44 channels // PS1 is the left hemisphere (the first 22 channels in the subject files) and PS2 is the right hemisphere (the second 22 channels). | paper |
+| Path length | sd_distance_mm=30; dpf=None | Hudak et al. 2018 doi:10.1371/journal.pone.0200931 | The interoptode distance was 3 cm. | paper |
+
+- Flag: Wavelengths (nm) not stated by the release or its paper; the value comes from the device specification, a software convention or a test on the data (see Confidence), not from the dataset.
+- Hemoglobin values are in mM.mm (concentration change x optical path length), as released. SNIRF has no dataUnit for this, so the SNIRF files carry none and mne.io.read_raw_snirf reads the values unscaled; channels.tsv states mM.mm. To get a concentration change, divide by the path length (source-detector distance x DPF): mmol*mm = mM*mm (concentration change x optical path length, Hitachi ETG-4000 output); written as channels.tsv unit mM.mm, values as released.
+- Wavelengths (nm): nominal ETG-4000 wavelengths; neither the release nor the paper states them; the release holds O2Hb only
+
+## Known issues
+
+- 19 of 19 converted files do not open with mne.io.read_raw_snirf (MNE-Python): MNE error: ValueError: At least two chromophore must exist in info, got [np.str_('hbo')] (the BIDS validator accepts them).
+- Single chromophore: this dataset holds HbO (oxygenated haemoglobin) only, with no HbR and no raw intensity or optical density, so it cannot be used for HbO/HbR-pair analyses (for example HbO-HbR correlation, CBSI or pair-based channel-quality checks). MNE-Python refuses haemoglobin files with one chromophore ('At least two chromophore must exist'); the files pass a single-chromophore load check (mne_bids.read_raw_bids with MNE's HbO/HbR pair check replaced by a check that every signal channel is HbO) and open with any SNIRF/HDF5 reader.
+- The values are O2Hb amplitudes in mmol*mm relative to the pre-measurement baseline as stated by the README (concentration change x unknown optical path length, the Hitachi ETG-4000 convention); they cannot be converted to molar without a path length, so channels.tsv units states mM.mm and SNIRF dataUnit is left out.
+- Some recordings contain large transients (absolute O2Hb up to ~67 mmol*mm in sub19, ~40 in several subjects against a mean absolute value of 0.2-0.6), kept as released.
+- sub16.txt (same size in the DANS file list, 214,495,232 bytes) ends inside its last row (29 of 45 fields, the last cell cut to '0.', no final newline): that partial sample is not converted, so sub-16 has 569,741 samples.
+
+## Optode positions
+
+- The converted recording files carry no optode positions. Probe layouts or positions kept in other files of the release (for example probeInfo.mat or layout files) are not converted; optodes.tsv lists the optodes with n/a coordinates.
+
+## Events
+
+- 17952 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
+- Trigger codes from column 45 (one sample per trial onset; README.pdf): 1 activation trial, 2 deactivation trial, 3 activation transfer trial, 4 deactivation transfer trial (0 = no trigger, not an event). Hudak et al. 2018: feedback blocks of 12 regulation trials of 30 s (up- or down-regulation of prefrontal O2Hb with continuous visual feedback) and an 8-trial transfer block without continuous feedback per session. The release does not state which point of the trial the trigger marks or the trial durations of each code, so durations are n/a. Per subject about 360 activation, 360 deactivation, 120 activation-transfer and 120 deactivation-transfer triggers.
+
+## Known gaps
+
+- Only oxygenated hemoglobin (O2Hb) is released (README: "oxygenated hemoglobin"); no deoxygenated hemoglobin and no raw light intensities..
+- No optode layout in the release: source/detector indices are the table channel numbers 1-44 (two Hitachi 3x5 probesets of 8 emitters and 7 detectors, 22 channels each, 3 cm interoptode distance per Hudak et al. 2018); the channel MNI coordinates (PS1.txt, PS2.txt) are not written as optode positions..
+- Session boundaries inside the concatenated 30-session recording are not marked; sample times are sample index / 10 Hz over the concatenation, not wall-clock time..
+- Participant-level data (age, sex, medication) are given only as group summaries (README: age M = 30.37, SD = 9.25; 6 female; 7 prescribed methylphenidate); no per-subject table..
+
