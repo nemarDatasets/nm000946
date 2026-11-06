@@ -1,0 +1,18 @@
+{
+ "id": "doi_10_17026_dans_xrk_hnhb",
+ "cid": "doi:10.17026/dans-xrk-hnhb",
+ "decision": "convert",
+ "reason": "goal300 new",
+ "family": "txt",
+ "fam_order": "1",
+ "hours": "",
+ "participants": "19",
+ "format": "txt",
+ "device": "Hitachi ETG-4000",
+ "licence": "CC0-1.0",
+ "size_gb": "",
+ "n_files": "",
+ "bids_compliant": "no",
+ "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/raw/doi_10_17026_dans_xrk_hnhb",
+ "title": "Functional near-infrared spectroscopy Neurofeedback in ADHD"
+}

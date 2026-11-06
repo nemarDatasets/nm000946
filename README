@@ -79,3 +79,9 @@ Acquisition facts that the recording files do not state, with where each value c
 - Session boundaries inside the concatenated 30-session recording are not marked; sample times are sample index / 10 Hz over the concatenation, not wall-clock time..
 - Participant-level data (age, sex, medication) are given only as group summaries (README: age M = 30.37, SD = 9.25; 6 female; 7 prescribed methylphenidate); no per-subject table..
 
+## Source data, code and quality checks (version 1.0.1)
+
+- sourcedata/dataverse_10.17026_dans-xrk-hnhb/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
+- code/qc/: unit check FLAG (hbo: declared unit implies median SD 1.73e+03 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+3); declared unit implies median SD 1.97e+03 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+3)); channel layout CONSISTENT, 0 outlier recordings.

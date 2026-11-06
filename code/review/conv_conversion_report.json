@@ -1,0 +1,1033 @@
+{
+  "id": "doi_10_17026_dans_xrk_hnhb",
+  "cid": "doi:10.17026/dans-xrk-hnhb",
+  "format": "table",
+  "formats_seen": {
+    "table": 19,
+    "duplicates_by_fingerprint": 0
+  },
+  "n_selected": 19,
+  "recordings": [
+    {
+      "bids": "sub-01/nirs/sub-01_task-neurofeedback_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "txt"
+      ],
+      "n_times_src": 586113,
+      "n_times_out": 586113,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.00000000014552,
+      "fs_out": 10.00000000014552,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 940,
+      "events_out": 940,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "ValueError: At least two chromophore must exist in info, got [np.str_('hbo')]",
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (release README.pdf: \"Each column of the data represents one sampling point (10Hz) of oxygenated hemoglobin\"; Hudak et al. 2018 PLoS ONE doi:10.1371/journal.pone.0200931 Methods: \"Sampling rate was set to 10 Hz.\")",
+        "hemoglobin values are in mM.mm (concentration x path length) as released (stated by the data release (release README.pdf (DANS doi:10.17026/dans-xrk-hnhb))); SNIRF dataUnit left out because SNIRF/MNE have no such unit; channels.tsv units states it",
+        "stimulus names mapped to one spelling per trigger code (dataset config trial_type_map)",
+        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from from the device specification, not the dataset (Scholkmann et al. 2014 NeuroImage 85:6-27 Table 1 (compiled from company websites), https://www.zora.uzh.ch/server/api/core/bitstreams/06118426-c9d5-412c-ad3f-f)"
+      ],
+      "events_stats": {
+        "raw_rows": 940,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 940,
+      "events_tsv": 940,
+      "events_max_onset_s": 58586.6,
+      "events_min_onset_s": 49.0,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 58611.3,
+      "pos_dim": 0,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWHBO": 44
+      }
+    },
+    {
+      "bids": "sub-10/nirs/sub-10_task-neurofeedback_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "txt"
+      ],
+      "n_times_src": 603921,
+      "n_times_out": 603921,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.00000000014552,
+      "fs_out": 10.00000000014552,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 960,
+      "events_out": 960,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "ValueError: At least two chromophore must exist in info, got [np.str_('hbo')]",
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (release README.pdf: \"Each column of the data represents one sampling point (10Hz) of oxygenated hemoglobin\"; Hudak et al. 2018 PLoS ONE doi:10.1371/journal.pone.0200931 Methods: \"Sampling rate was set to 10 Hz.\")",
+        "hemoglobin values are in mM.mm (concentration x path length) as released (stated by the data release (release README.pdf (DANS doi:10.17026/dans-xrk-hnhb))); SNIRF dataUnit left out because SNIRF/MNE have no such unit; channels.tsv units states it",
+        "stimulus names mapped to one spelling per trigger code (dataset config trial_type_map)",
+        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from from the device specification, not the dataset (Scholkmann et al. 2014 NeuroImage 85:6-27 Table 1 (compiled from company websites), https://www.zora.uzh.ch/server/api/core/bitstreams/06118426-c9d5-412c-ad3f-f)"
+      ],
+      "events_stats": {
+        "raw_rows": 960,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 960,
+      "events_tsv": 960,
+      "events_max_onset_s": 60339.4,
+      "events_min_onset_s": 22.8,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 60392.1,
+      "pos_dim": 0,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWHBO": 44
+      }
+    },
+    {
+      "bids": "sub-11/nirs/sub-11_task-neurofeedback_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "txt"
+      ],
+      "n_times_src": 594698,
+      "n_times_out": 594698,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.00000000014552,
+      "fs_out": 10.00000000014552,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 941,
+      "events_out": 941,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "ValueError: At least two chromophore must exist in info, got [np.str_('hbo')]",
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (release README.pdf: \"Each column of the data represents one sampling point (10Hz) of oxygenated hemoglobin\"; Hudak et al. 2018 PLoS ONE doi:10.1371/journal.pone.0200931 Methods: \"Sampling rate was set to 10 Hz.\")",
+        "hemoglobin values are in mM.mm (concentration x path length) as released (stated by the data release (release README.pdf (DANS doi:10.17026/dans-xrk-hnhb))); SNIRF dataUnit left out because SNIRF/MNE have no such unit; channels.tsv units states it",
+        "stimulus names mapped to one spelling per trigger code (dataset config trial_type_map)",
+        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from from the device specification, not the dataset (Scholkmann et al. 2014 NeuroImage 85:6-27 Table 1 (compiled from company websites), https://www.zora.uzh.ch/server/api/core/bitstreams/06118426-c9d5-412c-ad3f-f)"
+      ],
+      "events_stats": {
+        "raw_rows": 941,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 941,
+      "events_tsv": 941,
+      "events_max_onset_s": 59417.1,
+      "events_min_onset_s": 118.8,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 59469.8,
+      "pos_dim": 0,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWHBO": 44
+      }
+    },
+    {
+      "bids": "sub-12/nirs/sub-12_task-neurofeedback_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "txt"
+      ],
+      "n_times_src": 594171,
+      "n_times_out": 594171,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.00000000014552,
+      "fs_out": 10.00000000014552,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 960,
+      "events_out": 960,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "ValueError: At least two chromophore must exist in info, got [np.str_('hbo')]",
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (release README.pdf: \"Each column of the data represents one sampling point (10Hz) of oxygenated hemoglobin\"; Hudak et al. 2018 PLoS ONE doi:10.1371/journal.pone.0200931 Methods: \"Sampling rate was set to 10 Hz.\")",
+        "hemoglobin values are in mM.mm (concentration x path length) as released (stated by the data release (release README.pdf (DANS doi:10.17026/dans-xrk-hnhb))); SNIRF dataUnit left out because SNIRF/MNE have no such unit; channels.tsv units states it",
+        "stimulus names mapped to one spelling per trigger code (dataset config trial_type_map)",
+        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from from the device specification, not the dataset (Scholkmann et al. 2014 NeuroImage 85:6-27 Table 1 (compiled from company websites), https://www.zora.uzh.ch/server/api/core/bitstreams/06118426-c9d5-412c-ad3f-f)"
+      ],
+      "events_stats": {
+        "raw_rows": 960,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 960,
+      "events_tsv": 960,
+      "events_max_onset_s": 59363.5,
+      "events_min_onset_s": 56.7,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 59417.1,
+      "pos_dim": 0,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWHBO": 44
+      }
+    },
+    {
+      "bids": "sub-13/nirs/sub-13_task-neurofeedback_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "txt"
+      ],
+      "n_times_src": 589114,
+      "n_times_out": 589114,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.00000000014552,
+      "fs_out": 10.00000000014552,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 959,
+      "events_out": 959,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "ValueError: At least two chromophore must exist in info, got [np.str_('hbo')]",
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (release README.pdf: \"Each column of the data represents one sampling point (10Hz) of oxygenated hemoglobin\"; Hudak et al. 2018 PLoS ONE doi:10.1371/journal.pone.0200931 Methods: \"Sampling rate was set to 10 Hz.\")",
+        "hemoglobin values are in mM.mm (concentration x path length) as released (stated by the data release (release README.pdf (DANS doi:10.17026/dans-xrk-hnhb))); SNIRF dataUnit left out because SNIRF/MNE have no such unit; channels.tsv units states it",
+        "stimulus names mapped to one spelling per trigger code (dataset config trial_type_map)",
+        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from from the device specification, not the dataset (Scholkmann et al. 2014 NeuroImage 85:6-27 Table 1 (compiled from company websites), https://www.zora.uzh.ch/server/api/core/bitstreams/06118426-c9d5-412c-ad3f-f)"
+      ],
+      "events_stats": {
+        "raw_rows": 959,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 959,
+      "events_tsv": 959,
+      "events_max_onset_s": 58857.1,
+      "events_min_onset_s": 87.8,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 58911.4,
+      "pos_dim": 0,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWHBO": 44
+      }
+    },
+    {
+      "bids": "sub-14/nirs/sub-14_task-neurofeedback_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "txt"
+      ],
+      "n_times_src": 587705,
+      "n_times_out": 587705,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.00000000014552,
+      "fs_out": 10.00000000014552,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 960,
+      "events_out": 960,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "ValueError: At least two chromophore must exist in info, got [np.str_('hbo')]",
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (release README.pdf: \"Each column of the data represents one sampling point (10Hz) of oxygenated hemoglobin\"; Hudak et al. 2018 PLoS ONE doi:10.1371/journal.pone.0200931 Methods: \"Sampling rate was set to 10 Hz.\")",
+        "hemoglobin values are in mM.mm (concentration x path length) as released (stated by the data release (release README.pdf (DANS doi:10.17026/dans-xrk-hnhb))); SNIRF dataUnit left out because SNIRF/MNE have no such unit; channels.tsv units states it",
+        "stimulus names mapped to one spelling per trigger code (dataset config trial_type_map)",
+        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from from the device specification, not the dataset (Scholkmann et al. 2014 NeuroImage 85:6-27 Table 1 (compiled from company websites), https://www.zora.uzh.ch/server/api/core/bitstreams/06118426-c9d5-412c-ad3f-f)"
+      ],
+      "events_stats": {
+        "raw_rows": 960,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 960,
+      "events_tsv": 960,
+      "events_max_onset_s": 58716.7,
+      "events_min_onset_s": 22.8,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 58770.5,
+      "pos_dim": 0,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWHBO": 44
+      }
+    },
+    {
+      "bids": "sub-15/nirs/sub-15_task-neurofeedback_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "txt"
+      ],
+      "n_times_src": 583963,
+      "n_times_out": 583963,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.00000000014552,
+      "fs_out": 10.00000000014552,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 960,
+      "events_out": 960,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "ValueError: At least two chromophore must exist in info, got [np.str_('hbo')]",
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (release README.pdf: \"Each column of the data represents one sampling point (10Hz) of oxygenated hemoglobin\"; Hudak et al. 2018 PLoS ONE doi:10.1371/journal.pone.0200931 Methods: \"Sampling rate was set to 10 Hz.\")",
+        "hemoglobin values are in mM.mm (concentration x path length) as released (stated by the data release (release README.pdf (DANS doi:10.17026/dans-xrk-hnhb))); SNIRF dataUnit left out because SNIRF/MNE have no such unit; channels.tsv units states it",
+        "stimulus names mapped to one spelling per trigger code (dataset config trial_type_map)",
+        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from from the device specification, not the dataset (Scholkmann et al. 2014 NeuroImage 85:6-27 Table 1 (compiled from company websites), https://www.zora.uzh.ch/server/api/core/bitstreams/06118426-c9d5-412c-ad3f-f)"
+      ],
+      "events_stats": {
+        "raw_rows": 960,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 960,
+      "events_tsv": 960,
+      "events_max_onset_s": 58337.8,
+      "events_min_onset_s": 22.8,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 58396.3,
+      "pos_dim": 0,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWHBO": 44
+      }
+    },
+    {
+      "bids": "sub-16/nirs/sub-16_task-neurofeedback_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "txt"
+      ],
+      "n_times_src": 569741,
+      "n_times_out": 569741,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.00000000014552,
+      "fs_out": 10.00000000014552,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 912,
+      "events_out": 912,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "ValueError: At least two chromophore must exist in info, got [np.str_('hbo')]",
+      "notes": [
+        "the last table row has 29 of 45 fields (the source file ends inside that row); it is not converted",
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (release README.pdf: \"Each column of the data represents one sampling point (10Hz) of oxygenated hemoglobin\"; Hudak et al. 2018 PLoS ONE doi:10.1371/journal.pone.0200931 Methods: \"Sampling rate was set to 10 Hz.\")",
+        "hemoglobin values are in mM.mm (concentration x path length) as released (stated by the data release (release README.pdf (DANS doi:10.17026/dans-xrk-hnhb))); SNIRF dataUnit left out because SNIRF/MNE have no such unit; channels.tsv units states it",
+        "stimulus names mapped to one spelling per trigger code (dataset config trial_type_map)",
+        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from from the device specification, not the dataset (Scholkmann et al. 2014 NeuroImage 85:6-27 Table 1 (compiled from company websites), https://www.zora.uzh.ch/server/api/core/bitstreams/06118426-c9d5-412c-ad3f-f)"
+      ],
+      "events_stats": {
+        "raw_rows": 912,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 912,
+      "events_tsv": 912,
+      "events_max_onset_s": 56972.1,
+      "events_min_onset_s": 224.2,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 56974.1,
+      "pos_dim": 0,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWHBO": 44
+      }
+    },
+    {
+      "bids": "sub-17/nirs/sub-17_task-neurofeedback_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "txt"
+      ],
+      "n_times_src": 548468,
+      "n_times_out": 548468,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.00000000014552,
+      "fs_out": 10.00000000014552,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 897,
+      "events_out": 897,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "ValueError: At least two chromophore must exist in info, got [np.str_('hbo')]",
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (release README.pdf: \"Each column of the data represents one sampling point (10Hz) of oxygenated hemoglobin\"; Hudak et al. 2018 PLoS ONE doi:10.1371/journal.pone.0200931 Methods: \"Sampling rate was set to 10 Hz.\")",
+        "hemoglobin values are in mM.mm (concentration x path length) as released (stated by the data release (release README.pdf (DANS doi:10.17026/dans-xrk-hnhb))); SNIRF dataUnit left out because SNIRF/MNE have no such unit; channels.tsv units states it",
+        "stimulus names mapped to one spelling per trigger code (dataset config trial_type_map)",
+        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from from the device specification, not the dataset (Scholkmann et al. 2014 NeuroImage 85:6-27 Table 1 (compiled from company websites), https://www.zora.uzh.ch/server/api/core/bitstreams/06118426-c9d5-412c-ad3f-f)"
+      ],
+      "events_stats": {
+        "raw_rows": 897,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 897,
+      "events_tsv": 897,
+      "events_max_onset_s": 54793.0,
+      "events_min_onset_s": 42.7,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 54846.8,
+      "pos_dim": 0,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWHBO": 44
+      }
+    },
+    {
+      "bids": "sub-18/nirs/sub-18_task-neurofeedback_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "txt"
+      ],
+      "n_times_src": 591033,
+      "n_times_out": 591033,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.00000000014552,
+      "fs_out": 10.00000000014552,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 960,
+      "events_out": 960,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "ValueError: At least two chromophore must exist in info, got [np.str_('hbo')]",
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (release README.pdf: \"Each column of the data represents one sampling point (10Hz) of oxygenated hemoglobin\"; Hudak et al. 2018 PLoS ONE doi:10.1371/journal.pone.0200931 Methods: \"Sampling rate was set to 10 Hz.\")",
+        "hemoglobin values are in mM.mm (concentration x path length) as released (stated by the data release (release README.pdf (DANS doi:10.17026/dans-xrk-hnhb))); SNIRF dataUnit left out because SNIRF/MNE have no such unit; channels.tsv units states it",
+        "stimulus names mapped to one spelling per trigger code (dataset config trial_type_map)",
+        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from from the device specification, not the dataset (Scholkmann et al. 2014 NeuroImage 85:6-27 Table 1 (compiled from company websites), https://www.zora.uzh.ch/server/api/core/bitstreams/06118426-c9d5-412c-ad3f-f)"
+      ],
+      "events_stats": {
+        "raw_rows": 960,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 960,
+      "events_tsv": 960,
+      "events_max_onset_s": 59049.7,
+      "events_min_onset_s": 31.5,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 59103.3,
+      "pos_dim": 0,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWHBO": 44
+      }
+    },
+    {
+      "bids": "sub-19/nirs/sub-19_task-neurofeedback_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "txt"
+      ],
+      "n_times_src": 581496,
+      "n_times_out": 581496,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.00000000014552,
+      "fs_out": 10.00000000014552,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 925,
+      "events_out": 925,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "ValueError: At least two chromophore must exist in info, got [np.str_('hbo')]",
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (release README.pdf: \"Each column of the data represents one sampling point (10Hz) of oxygenated hemoglobin\"; Hudak et al. 2018 PLoS ONE doi:10.1371/journal.pone.0200931 Methods: \"Sampling rate was set to 10 Hz.\")",
+        "hemoglobin values are in mM.mm (concentration x path length) as released (stated by the data release (release README.pdf (DANS doi:10.17026/dans-xrk-hnhb))); SNIRF dataUnit left out because SNIRF/MNE have no such unit; channels.tsv units states it",
+        "stimulus names mapped to one spelling per trigger code (dataset config trial_type_map)",
+        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from from the device specification, not the dataset (Scholkmann et al. 2014 NeuroImage 85:6-27 Table 1 (compiled from company websites), https://www.zora.uzh.ch/server/api/core/bitstreams/06118426-c9d5-412c-ad3f-f)"
+      ],
+      "events_stats": {
+        "raw_rows": 925,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 925,
+      "events_tsv": 925,
+      "events_max_onset_s": 58125.7,
+      "events_min_onset_s": 69.6,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 58149.6,
+      "pos_dim": 0,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWHBO": 44
+      }
+    },
+    {
+      "bids": "sub-02/nirs/sub-02_task-neurofeedback_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "txt"
+      ],
+      "n_times_src": 627288,
+      "n_times_out": 627288,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.00000000014552,
+      "fs_out": 10.00000000014552,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 961,
+      "events_out": 961,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "ValueError: At least two chromophore must exist in info, got [np.str_('hbo')]",
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (release README.pdf: \"Each column of the data represents one sampling point (10Hz) of oxygenated hemoglobin\"; Hudak et al. 2018 PLoS ONE doi:10.1371/journal.pone.0200931 Methods: \"Sampling rate was set to 10 Hz.\")",
+        "hemoglobin values are in mM.mm (concentration x path length) as released (stated by the data release (release README.pdf (DANS doi:10.17026/dans-xrk-hnhb))); SNIRF dataUnit left out because SNIRF/MNE have no such unit; channels.tsv units states it",
+        "stimulus names mapped to one spelling per trigger code (dataset config trial_type_map)",
+        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from from the device specification, not the dataset (Scholkmann et al. 2014 NeuroImage 85:6-27 Table 1 (compiled from company websites), https://www.zora.uzh.ch/server/api/core/bitstreams/06118426-c9d5-412c-ad3f-f)"
+      ],
+      "events_stats": {
+        "raw_rows": 961,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 961,
+      "events_tsv": 961,
+      "events_max_onset_s": 62704.0,
+      "events_min_onset_s": 21.2,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 62728.8,
+      "pos_dim": 0,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWHBO": 44
+      }
+    },
+    {
+      "bids": "sub-03/nirs/sub-03_task-neurofeedback_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "txt"
+      ],
+      "n_times_src": 581810,
+      "n_times_out": 581810,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.00000000014552,
+      "fs_out": 10.00000000014552,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 962,
+      "events_out": 962,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "ValueError: At least two chromophore must exist in info, got [np.str_('hbo')]",
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (release README.pdf: \"Each column of the data represents one sampling point (10Hz) of oxygenated hemoglobin\"; Hudak et al. 2018 PLoS ONE doi:10.1371/journal.pone.0200931 Methods: \"Sampling rate was set to 10 Hz.\")",
+        "hemoglobin values are in mM.mm (concentration x path length) as released (stated by the data release (release README.pdf (DANS doi:10.17026/dans-xrk-hnhb))); SNIRF dataUnit left out because SNIRF/MNE have no such unit; channels.tsv units states it",
+        "stimulus names mapped to one spelling per trigger code (dataset config trial_type_map)",
+        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from from the device specification, not the dataset (Scholkmann et al. 2014 NeuroImage 85:6-27 Table 1 (compiled from company websites), https://www.zora.uzh.ch/server/api/core/bitstreams/06118426-c9d5-412c-ad3f-f)"
+      ],
+      "events_stats": {
+        "raw_rows": 962,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 962,
+      "events_tsv": 962,
+      "events_max_onset_s": 58127.0,
+      "events_min_onset_s": 17.2,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 58181.0,
+      "pos_dim": 0,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWHBO": 44
+      }
+    },
+    {
+      "bids": "sub-04/nirs/sub-04_task-neurofeedback_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "txt"
+      ],
+      "n_times_src": 554569,
+      "n_times_out": 554569,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.00000000014552,
+      "fs_out": 10.00000000014552,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 907,
+      "events_out": 907,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "ValueError: At least two chromophore must exist in info, got [np.str_('hbo')]",
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (release README.pdf: \"Each column of the data represents one sampling point (10Hz) of oxygenated hemoglobin\"; Hudak et al. 2018 PLoS ONE doi:10.1371/journal.pone.0200931 Methods: \"Sampling rate was set to 10 Hz.\")",
+        "hemoglobin values are in mM.mm (concentration x path length) as released (stated by the data release (release README.pdf (DANS doi:10.17026/dans-xrk-hnhb))); SNIRF dataUnit left out because SNIRF/MNE have no such unit; channels.tsv units states it",
+        "stimulus names mapped to one spelling per trigger code (dataset config trial_type_map)",
+        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from from the device specification, not the dataset (Scholkmann et al. 2014 NeuroImage 85:6-27 Table 1 (compiled from company websites), https://www.zora.uzh.ch/server/api/core/bitstreams/06118426-c9d5-412c-ad3f-f)"
+      ],
+      "events_stats": {
+        "raw_rows": 907,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 907,
+      "events_tsv": 907,
+      "events_max_onset_s": 55405.7,
+      "events_min_onset_s": 23.8,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 55456.9,
+      "pos_dim": 0,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWHBO": 44
+      }
+    },
+    {
+      "bids": "sub-05/nirs/sub-05_task-neurofeedback_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "txt"
+      ],
+      "n_times_src": 600963,
+      "n_times_out": 600963,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.00000000014552,
+      "fs_out": 10.00000000014552,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 908,
+      "events_out": 908,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "ValueError: At least two chromophore must exist in info, got [np.str_('hbo')]",
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (release README.pdf: \"Each column of the data represents one sampling point (10Hz) of oxygenated hemoglobin\"; Hudak et al. 2018 PLoS ONE doi:10.1371/journal.pone.0200931 Methods: \"Sampling rate was set to 10 Hz.\")",
+        "hemoglobin values are in mM.mm (concentration x path length) as released (stated by the data release (release README.pdf (DANS doi:10.17026/dans-xrk-hnhb))); SNIRF dataUnit left out because SNIRF/MNE have no such unit; channels.tsv units states it",
+        "stimulus names mapped to one spelling per trigger code (dataset config trial_type_map)",
+        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from from the device specification, not the dataset (Scholkmann et al. 2014 NeuroImage 85:6-27 Table 1 (compiled from company websites), https://www.zora.uzh.ch/server/api/core/bitstreams/06118426-c9d5-412c-ad3f-f)"
+      ],
+      "events_stats": {
+        "raw_rows": 908,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 908,
+      "events_tsv": 908,
+      "events_max_onset_s": 60041.8,
+      "events_min_onset_s": 38.3,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 60096.3,
+      "pos_dim": 0,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWHBO": 44
+      }
+    },
+    {
+      "bids": "sub-06/nirs/sub-06_task-neurofeedback_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "txt"
+      ],
+      "n_times_src": 586804,
+      "n_times_out": 586804,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.00000000014552,
+      "fs_out": 10.00000000014552,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 960,
+      "events_out": 960,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "ValueError: At least two chromophore must exist in info, got [np.str_('hbo')]",
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (release README.pdf: \"Each column of the data represents one sampling point (10Hz) of oxygenated hemoglobin\"; Hudak et al. 2018 PLoS ONE doi:10.1371/journal.pone.0200931 Methods: \"Sampling rate was set to 10 Hz.\")",
+        "hemoglobin values are in mM.mm (concentration x path length) as released (stated by the data release (release README.pdf (DANS doi:10.17026/dans-xrk-hnhb))); SNIRF dataUnit left out because SNIRF/MNE have no such unit; channels.tsv units states it",
+        "stimulus names mapped to one spelling per trigger code (dataset config trial_type_map)",
+        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from from the device specification, not the dataset (Scholkmann et al. 2014 NeuroImage 85:6-27 Table 1 (compiled from company websites), https://www.zora.uzh.ch/server/api/core/bitstreams/06118426-c9d5-412c-ad3f-f)"
+      ],
+      "events_stats": {
+        "raw_rows": 960,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 960,
+      "events_tsv": 960,
+      "events_max_onset_s": 58626.5,
+      "events_min_onset_s": 44.0,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 58680.4,
+      "pos_dim": 0,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWHBO": 44
+      }
+    },
+    {
+      "bids": "sub-07/nirs/sub-07_task-neurofeedback_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "txt"
+      ],
+      "n_times_src": 585568,
+      "n_times_out": 585568,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.00000000014552,
+      "fs_out": 10.00000000014552,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 960,
+      "events_out": 960,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "ValueError: At least two chromophore must exist in info, got [np.str_('hbo')]",
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (release README.pdf: \"Each column of the data represents one sampling point (10Hz) of oxygenated hemoglobin\"; Hudak et al. 2018 PLoS ONE doi:10.1371/journal.pone.0200931 Methods: \"Sampling rate was set to 10 Hz.\")",
+        "hemoglobin values are in mM.mm (concentration x path length) as released (stated by the data release (release README.pdf (DANS doi:10.17026/dans-xrk-hnhb))); SNIRF dataUnit left out because SNIRF/MNE have no such unit; channels.tsv units states it",
+        "stimulus names mapped to one spelling per trigger code (dataset config trial_type_map)",
+        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from from the device specification, not the dataset (Scholkmann et al. 2014 NeuroImage 85:6-27 Table 1 (compiled from company websites), https://www.zora.uzh.ch/server/api/core/bitstreams/06118426-c9d5-412c-ad3f-f)"
+      ],
+      "events_stats": {
+        "raw_rows": 960,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 960,
+      "events_tsv": 960,
+      "events_max_onset_s": 58503.3,
+      "events_min_onset_s": 169.9,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 58556.8,
+      "pos_dim": 0,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWHBO": 44
+      }
+    },
+    {
+      "bids": "sub-08/nirs/sub-08_task-neurofeedback_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "txt"
+      ],
+      "n_times_src": 598369,
+      "n_times_out": 598369,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.00000000014552,
+      "fs_out": 10.00000000014552,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 960,
+      "events_out": 960,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "ValueError: At least two chromophore must exist in info, got [np.str_('hbo')]",
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (release README.pdf: \"Each column of the data represents one sampling point (10Hz) of oxygenated hemoglobin\"; Hudak et al. 2018 PLoS ONE doi:10.1371/journal.pone.0200931 Methods: \"Sampling rate was set to 10 Hz.\")",
+        "hemoglobin values are in mM.mm (concentration x path length) as released (stated by the data release (release README.pdf (DANS doi:10.17026/dans-xrk-hnhb))); SNIRF dataUnit left out because SNIRF/MNE have no such unit; channels.tsv units states it",
+        "stimulus names mapped to one spelling per trigger code (dataset config trial_type_map)",
+        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from from the device specification, not the dataset (Scholkmann et al. 2014 NeuroImage 85:6-27 Table 1 (compiled from company websites), https://www.zora.uzh.ch/server/api/core/bitstreams/06118426-c9d5-412c-ad3f-f)"
+      ],
+      "events_stats": {
+        "raw_rows": 960,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 960,
+      "events_tsv": 960,
+      "events_max_onset_s": 59783.2,
+      "events_min_onset_s": 32.7,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 59836.9,
+      "pos_dim": 0,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWHBO": 44
+      }
+    },
+    {
+      "bids": "sub-09/nirs/sub-09_task-neurofeedback_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "txt"
+      ],
+      "n_times_src": 657234,
+      "n_times_out": 657234,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.00000000014552,
+      "fs_out": 10.00000000014552,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 960,
+      "events_out": 960,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "ValueError: At least two chromophore must exist in info, got [np.str_('hbo')]",
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (release README.pdf: \"Each column of the data represents one sampling point (10Hz) of oxygenated hemoglobin\"; Hudak et al. 2018 PLoS ONE doi:10.1371/journal.pone.0200931 Methods: \"Sampling rate was set to 10 Hz.\")",
+        "hemoglobin values are in mM.mm (concentration x path length) as released (stated by the data release (release README.pdf (DANS doi:10.17026/dans-xrk-hnhb))); SNIRF dataUnit left out because SNIRF/MNE have no such unit; channels.tsv units states it",
+        "stimulus names mapped to one spelling per trigger code (dataset config trial_type_map)",
+        "probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from from the device specification, not the dataset (Scholkmann et al. 2014 NeuroImage 85:6-27 Table 1 (compiled from company websites), https://www.zora.uzh.ch/server/api/core/bitstreams/06118426-c9d5-412c-ad3f-f)"
+      ],
+      "events_stats": {
+        "raw_rows": 960,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 960,
+      "events_tsv": 960,
+      "events_max_onset_s": 65669.6,
+      "events_min_onset_s": 94.8,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 65723.4,
+      "pos_dim": 0,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWHBO": 44
+      }
+    }
+  ],
+  "errors": [],
+  "subject_rules": {
+    "regex": 19
+  },
+  "subjects": 19,
+  "subjects_census": "unknown",
+  "subjects_expected": 19,
+  "events_beyond_recording_ok": [],
+  "hours": 311.751,
+  "n_ok": 19,
+  "n_fail": 0,
+  "n_source_unusable": 0,
+  "allow_failures": false,
+  "rt_all": true,
+  "seconds": 424.1,
+  "facts": {
+    "hb_unit": {
+      "value": "mM*mm",
+      "confidence": "stated"
+    },
+    "sampling_frequency": {
+      "value": 10,
+      "confidence": "stated"
+    },
+    "device": {
+      "value": "Hitachi ETG-4000",
+      "confidence": "stated"
+    },
+    "wavelengths": {
+      "value": [
+        695,
+        830
+      ],
+      "confidence": "device-spec"
+    },
+    "channel_kinds": {
+      "value": "HbO only (44 channels) + trigger column",
+      "confidence": "stated"
+    },
+    "layout": {
+      "value": "two 3x5 probesets (8 emitters, 7 detectors, 22 channels each; left = channels 1-22, right = channels 23-44)",
+      "confidence": "paper"
+    },
+    "path_length": {
+      "value": {
+        "sd_distance_mm": 30,
+        "dpf": null
+      },
+      "confidence": "paper"
+    }
+  }
+}

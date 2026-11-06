@@ -1,0 +1,94 @@
+{
+ "id": "doi_10_17026_dans_xrk_hnhb",
+ "qc_version": "qc-1",
+ "tree": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/doi_10_17026_dans_xrk_hnhb/bids",
+ "n_recordings": 19,
+ "n_read": 19,
+ "read_errors": [],
+ "by_type": {
+  "hbo": {
+   "recordings": 19,
+   "verdict": "FLAG",
+   "verdict_counts": {
+    "FLAG": 19
+   },
+   "reasons": {
+    "declared unit implies median SD 1.73e+03 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+3)": 1,
+    "declared unit implies median SD 1.97e+03 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+3)": 1,
+    "declared unit implies median SD 382 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+3)": 1,
+    "declared unit implies median SD 465 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+3)": 1,
+    "declared unit implies median SD 617 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+3)": 1,
+    "declared unit implies median SD 293 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+3)": 1,
+    "declared unit implies median SD 315 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+3)": 1,
+    "declared unit implies median SD 308 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+3)": 1,
+    "declared unit implies median SD 366 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+3)": 1,
+    "declared unit implies median SD 266 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+3)": 1,
+    "declared unit implies median SD 346 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+3)": 1,
+    "declared unit implies median SD 376 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+3)": 1,
+    "declared unit implies median SD 1.26e+03 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+3)": 1,
+    "declared unit implies median SD 442 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+3)": 1,
+    "declared unit implies median SD 1.35e+03 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+3)": 1,
+    "declared unit implies median SD 871 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+3)": 1,
+    "declared unit implies median SD 1.1e+03 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+3)": 1,
+    "declared unit implies median SD 291 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+3)": 1,
+    "declared unit implies median SD 2.93e+03 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+3)": 1
+   },
+   "units_channels_tsv": {
+    "mM.mm": 836
+   },
+   "units_snirf": {
+    "none": 836
+   },
+   "median_channel_sd_p50": 0.441734,
+   "median_channel_sd_range": [
+    0.265507,
+    2.92561
+   ],
+   "median_level_p50": 0.0253873,
+   "magnitude_suggests": {
+    "uM": 19
+   },
+   "flag_examples": [
+    "sub-01/nirs/sub-01_task-neurofeedback_nirs.snirf",
+    "sub-02/nirs/sub-02_task-neurofeedback_nirs.snirf",
+    "sub-03/nirs/sub-03_task-neurofeedback_nirs.snirf",
+    "sub-04/nirs/sub-04_task-neurofeedback_nirs.snirf",
+    "sub-05/nirs/sub-05_task-neurofeedback_nirs.snirf",
+    "sub-06/nirs/sub-06_task-neurofeedback_nirs.snirf",
+    "sub-07/nirs/sub-07_task-neurofeedback_nirs.snirf",
+    "sub-08/nirs/sub-08_task-neurofeedback_nirs.snirf",
+    "sub-09/nirs/sub-09_task-neurofeedback_nirs.snirf",
+    "sub-10/nirs/sub-10_task-neurofeedback_nirs.snirf"
+   ]
+  }
+ },
+ "sampling": {
+  "sfreq_sidecar": {
+   "10.0": 19
+  },
+  "n_mismatch_gt1pct": 0,
+  "max_rel_err": 0.0,
+  "time_unit": {
+   "s": 19
+  },
+  "n_time_not_increasing": 0,
+  "n_time_gaps": 0,
+  "n_duration_mismatch": 0,
+  "examples": []
+ },
+ "events": {
+  "recordings_with_events_tsv": 19,
+  "events_total": 17952,
+  "n_nonnumeric_onset": 0,
+  "n_before_start": 0,
+  "n_after_end": 0,
+  "n_end_after_recording": 0,
+  "recordings_units_suspect": {},
+  "examples_outside": []
+ },
+ "problems": [
+  "hbo: declared unit implies median SD 1.73e+03 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+3); declared unit implies median SD 1.97e+03 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+3)"
+ ],
+ "verdict": "FLAG",
+ "seconds": 21.2
+}

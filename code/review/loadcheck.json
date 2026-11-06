@@ -1,0 +1,90 @@
+{
+ "id": "doi_10_17026_dans_xrk_hnhb",
+ "n_files": 19,
+ "checked": 19,
+ "files": [
+  {
+   "file": "sub-01/nirs/sub-01_task-neurofeedback_nirs.snirf",
+   "error": "read_raw_bids: ValueError: At least two chromophore must exist in info, got [np.str_('hbo')]"
+  },
+  {
+   "file": "sub-02/nirs/sub-02_task-neurofeedback_nirs.snirf",
+   "error": "read_raw_bids: ValueError: At least two chromophore must exist in info, got [np.str_('hbo')]"
+  },
+  {
+   "file": "sub-03/nirs/sub-03_task-neurofeedback_nirs.snirf",
+   "error": "read_raw_bids: ValueError: At least two chromophore must exist in info, got [np.str_('hbo')]"
+  },
+  {
+   "file": "sub-04/nirs/sub-04_task-neurofeedback_nirs.snirf",
+   "error": "read_raw_bids: ValueError: At least two chromophore must exist in info, got [np.str_('hbo')]"
+  },
+  {
+   "file": "sub-05/nirs/sub-05_task-neurofeedback_nirs.snirf",
+   "error": "read_raw_bids: ValueError: At least two chromophore must exist in info, got [np.str_('hbo')]"
+  },
+  {
+   "file": "sub-06/nirs/sub-06_task-neurofeedback_nirs.snirf",
+   "error": "read_raw_bids: ValueError: At least two chromophore must exist in info, got [np.str_('hbo')]"
+  },
+  {
+   "file": "sub-07/nirs/sub-07_task-neurofeedback_nirs.snirf",
+   "error": "read_raw_bids: ValueError: At least two chromophore must exist in info, got [np.str_('hbo')]"
+  },
+  {
+   "file": "sub-08/nirs/sub-08_task-neurofeedback_nirs.snirf",
+   "error": "read_raw_bids: ValueError: At least two chromophore must exist in info, got [np.str_('hbo')]"
+  },
+  {
+   "file": "sub-09/nirs/sub-09_task-neurofeedback_nirs.snirf",
+   "error": "read_raw_bids: ValueError: At least two chromophore must exist in info, got [np.str_('hbo')]"
+  },
+  {
+   "file": "sub-10/nirs/sub-10_task-neurofeedback_nirs.snirf",
+   "error": "read_raw_bids: ValueError: At least two chromophore must exist in info, got [np.str_('hbo')]"
+  },
+  {
+   "file": "sub-11/nirs/sub-11_task-neurofeedback_nirs.snirf",
+   "error": "read_raw_bids: ValueError: At least two chromophore must exist in info, got [np.str_('hbo')]"
+  },
+  {
+   "file": "sub-12/nirs/sub-12_task-neurofeedback_nirs.snirf",
+   "error": "read_raw_bids: ValueError: At least two chromophore must exist in info, got [np.str_('hbo')]"
+  },
+  {
+   "file": "sub-13/nirs/sub-13_task-neurofeedback_nirs.snirf",
+   "error": "read_raw_bids: ValueError: At least two chromophore must exist in info, got [np.str_('hbo')]"
+  },
+  {
+   "file": "sub-14/nirs/sub-14_task-neurofeedback_nirs.snirf",
+   "error": "read_raw_bids: ValueError: At least two chromophore must exist in info, got [np.str_('hbo')]"
+  },
+  {
+   "file": "sub-15/nirs/sub-15_task-neurofeedback_nirs.snirf",
+   "error": "read_raw_bids: ValueError: At least two chromophore must exist in info, got [np.str_('hbo')]"
+  },
+  {
+   "file": "sub-16/nirs/sub-16_task-neurofeedback_nirs.snirf",
+   "error": "read_raw_bids: ValueError: At least two chromophore must exist in info, got [np.str_('hbo')]"
+  },
+  {
+   "file": "sub-17/nirs/sub-17_task-neurofeedback_nirs.snirf",
+   "error": "read_raw_bids: ValueError: At least two chromophore must exist in info, got [np.str_('hbo')]"
+  },
+  {
+   "file": "sub-18/nirs/sub-18_task-neurofeedback_nirs.snirf",
+   "error": "read_raw_bids: ValueError: At least two chromophore must exist in info, got [np.str_('hbo')]"
+  },
+  {
+   "file": "sub-19/nirs/sub-19_task-neurofeedback_nirs.snirf",
+   "error": "read_raw_bids: ValueError: At least two chromophore must exist in info, got [np.str_('hbo')]"
+  }
+ ],
+ "n_bad": 19,
+ "types_total": {},
+ "sfreqs": [],
+ "annotations_total": 0,
+ "verdict": "LOAD_FAIL",
+ "reason": "read_raw_bids:  At least two chromophore must exist in info, got [np.str_('hbo')] x19",
+ "seconds": 7.5
+}

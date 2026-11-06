@@ -1,0 +1,47 @@
+{
+ "id": "doi_10_17026_dans_xrk_hnhb",
+ "cid": "doi:10.17026/dans-xrk-hnhb",
+ "validator": {
+  "rc": 0,
+  "errors": 0,
+  "warnings": 534,
+  "codes": {
+   "warning:SIDECAR_KEY_RECOMMENDED": 361,
+   "warning:JSON_KEY_RECOMMENDED": 172,
+   "warning:TOO_FEW_AUTHORS": 1
+  },
+  "schema": "1.2.7",
+  "validator": null
+ },
+ "roundtrip": {
+  "n": 19,
+  "ok": 19,
+  "data_exact": 19,
+  "n_times_ok": 19,
+  "time_equal": 19,
+  "mne_ok": 0
+ },
+ "events": {
+  "expected": 17952,
+  "tsv": 17952,
+  "src_stim_rows": 17952,
+  "duplicate_rows": 0,
+  "placeholder_rows": 0,
+  "from_source_events_tsv": 0,
+  "onsets_beyond_recording": 0,
+  "onset_unparsable": 0
+ },
+ "warnings": [],
+ "privacy": {
+  "n_files": 121,
+  "findings": 0,
+  "kinds": {},
+  "tokens_checked": 0
+ },
+ "files": 121,
+ "bytes": 4044356826,
+ "subjects": 19,
+ "hours": 311.751,
+ "verdict": "GATE_OK",
+ "reasons": []
+}

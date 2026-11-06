@@ -1,0 +1,94 @@
+{
+ "reader": "table",
+ "include_regex": "(^|/)sub\\d+\\.txt$",
+ "subject_regex": "(?:^|/)sub(\\d+)\\.txt$",
+ "task": "neurofeedback",
+ "subjects_expected": 19,
+ "subjects_evidence": "DANS record description: \"The full set includes all 19 subjects, who underwent the full 30 training sessions\"; README.pdf: \"The data are from 19 subjects with ADHD\"; release holds sub1.txt ... sub19.txt (19 files).",
+ "table": {
+  "kind": "csv",
+  "sep": ",",
+  "header": false,
+  "fs": 10,
+  "fs_source": "release README.pdf: \"Each column of the data represents one sampling point (10Hz) of oxygenated hemoglobin\"; Hudak et al. 2018 PLoS ONE doi:10.1371/journal.pone.0200931 Methods: \"Sampling rate was set to 10 Hz.\"",
+  "columns": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43
+  ],
+  "kind_map": {
+   "HbO": "."
+  },
+  "marker_col": 44,
+  "drop_truncated_last_row": true
+ },
+ "trial_type_map": {
+  "1": "activation",
+  "2": "deactivation",
+  "3": "activation_transfer",
+  "4": "deactivation_transfer"
+ },
+ "sidecar_meta": {
+  "ManufacturerName": "Hitachi",
+  "Model": "ETG-4000"
+ },
+ "table_note": "Each subject file sub<N>.txt is a comma-separated table without header, one row per sample at 10 Hz and 45 columns: columns 1-22 hold oxygenated hemoglobin (O2Hb) of the left-hemisphere probeset (PS1 CH1-CH22), columns 23-44 O2Hb of the right-hemisphere probeset (PS2 CH1-CH22) and column 45 the trigger code (README.pdf: \"the first 22 rows of which contain the raw NIRS data ... from the left-hemisphere probset. The second 22 rows contain the data from the right-hemisphere probeset ... The 45th row contains the triggers\"; the README calls the sample axis 'columns', the files store samples as rows). Converted channel k (S<k>_D<k>) is table column k: k = 1-22 is left CH k, k = 23-44 is right CH k-22. All 30 neurofeedback sessions of a subject were concatenated by the depositors into one file (README: \"All 30 sessions of NF were concatenated into single files for convenience\"); the session boundaries are not marked, so each subject has one run of about 16 h.",
+ "events_note": "Trigger codes from column 45 (one sample per trial onset; README.pdf): 1 activation trial, 2 deactivation trial, 3 activation transfer trial, 4 deactivation transfer trial (0 = no trigger, not an event). Hudak et al. 2018: feedback blocks of 12 regulation trials of 30 s (up- or down-regulation of prefrontal O2Hb with continuous visual feedback) and an 8-trial transfer block without continuous feedback per session. The release does not state which point of the trial the trigger marks or the trial durations of each code, so durations are n/a. Per subject about 360 activation, 360 deactivation, 120 activation-transfer and 120 deactivation-transfer triggers.",
+ "not_converted_note": "PS1.txt / PS2.txt (MNI coordinates of the 22 channel midpoints of the left / right probeset), PS1_anatomy.txt / PS2_anatomy.txt (most probable Brodmann area per channel), README.pdf, draft_paper_functionally_disconnected.pdf and the DANS easy-migration.zip metadata are not converted.",
+ "known_gaps": [
+  "Only oxygenated hemoglobin (O2Hb) is released (README: \"oxygenated hemoglobin\"); no deoxygenated hemoglobin and no raw light intensities.",
+  "No optode layout in the release: source/detector indices are the table channel numbers 1-44 (two Hitachi 3x5 probesets of 8 emitters and 7 detectors, 22 channels each, 3 cm interoptode distance per Hudak et al. 2018); the channel MNI coordinates (PS1.txt, PS2.txt) are not written as optode positions.",
+  "Session boundaries inside the concatenated 30-session recording are not marked; sample times are sample index / 10 Hz over the concatenation, not wall-clock time.",
+  "Participant-level data (age, sex, medication) are given only as group summaries (README: age M = 30.37, SD = 9.25; 6 female; 7 prescribed methylphenidate); no per-subject table."
+ ],
+ "participants_note": [
+  "19 adults with ADHD (combined subtype) who completed 30 fNIRS neurofeedback sessions (Hudak et al. 2018). Group summary only (README.pdf): age M = 30.37 years, SD = 9.25; 6 female; 7 prescribed methylphenidate."
+ ],
+ "known_issues": [
+  "Single chromophore: this dataset holds HbO (oxygenated haemoglobin) only, with no HbR and no raw intensity or optical density, so it cannot be used for HbO/HbR-pair analyses (for example HbO-HbR correlation, CBSI or pair-based channel-quality checks). MNE-Python refuses haemoglobin files with one chromophore ('At least two chromophore must exist'); the files pass a single-chromophore load check (mne_bids.read_raw_bids with MNE's HbO/HbR pair check replaced by a check that every signal channel is HbO) and open with any SNIRF/HDF5 reader",
+  "The values are O2Hb amplitudes in mmol*mm relative to the pre-measurement baseline as stated by the README (concentration change x unknown optical path length, the Hitachi ETG-4000 convention); they cannot be converted to molar without a path length, so channels.tsv units states mM.mm and SNIRF dataUnit is left out.",
+  "Some recordings contain large transients (absolute O2Hb up to ~67 mmol*mm in sub19, ~40 in several subjects against a mean absolute value of 0.2-0.6), kept as released.",
+  "sub16.txt (same size in the DANS file list, 214,495,232 bytes) ends inside its last row (29 of 45 fields, the last cell cut to '0.', no final newline): that partial sample is not converted, so sub-16 has 569,741 samples."
+ ]
+}
