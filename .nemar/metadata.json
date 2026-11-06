@@ -1,0 +1,76 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Hudak, J.P.": {
+      "orcid": "0000-0003-0342-7985"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17026/dans-xrk-hnhb",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1371/journal.pone.0200931",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000946",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000946",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "fNIRS neurofeedback training in adults with ADHD (Hudak et al. 2018)",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "3.77 GB (20 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 19 adults with combined-subtype ADHD who completed 30 neurofeedback training sessions. Oxygenated hemoglobin signals were acquired at 10 Hz from two 22-channel probesets over the left and right hemispheres using a Hitachi ETG-4000. This copy is a BIDS-NIRS (SNIRF) conversion of the public DANS data release, with the sessions of each subject concatenated into a single run.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a Hitachi ETG-4000 at 10 Hz using two 3x5 optode probesets (8 emitters, 7 detectors, 22 channels each) covering the left and right hemispheres. Oxygenated hemoglobin amplitudes (mM*mm) and trigger codes were exported as tables. Participants completed 30 neurofeedback sessions, which the depositors concatenated per subject.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "neurofeedback"
+    },
+    {
+      "term": "Attention Deficit Disorder with Hyperactivity",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001289"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "Neurofeedback",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D058765"
+    },
+    {
+      "term": "hemoglobin"
+    }
+  ],
+  "source_hash": "0b31e5fe99b90e53258b571aa507238dafc3bb716f96034f3d8245cbd2603845"
+}
