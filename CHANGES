@@ -1,3 +1,6 @@
+1.0.2
+  - README Known issues (fix1108 lane, coordinator item 10): each recording is the concatenation of the participant's neurofeedback sessions (release README.pdf: 30 sessions of 32 min, 'All 30 sessions of NF were concatenated into single files'). Test numbers: time base verified (10 Hz stated; 548,468-657,234 samples = 15.24-18.26 h per file, mean 16.41 h = 30 x 32.8 min); trials per file 897-962 (32 per session: 12 activation, 12 deactivation, 8 transfer; 30 transfer blocks in 12 files, 28-29 in 7); session boundaries are not marked in the release and the recordings are kept unsplit (a split is listed for a decision). Data unchanged.
+
 1.0.1
   - sourcedata/ added: the original release files exactly as downloaded (28 files, 4,281,022,753 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
   - code/ added: converter snapshot 1859ec7664, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
