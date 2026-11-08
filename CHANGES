@@ -1,3 +1,11 @@
+1.0.3
+  - Paper/report match (Bruno 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit 0dc4099d16e8; MATCH.md: fact by fact, deposit value, paper value, verdict, quote, source/page) and the README section "Paper and verification".
+  - sourcedata/paper/ added: 10.1371_journal.pone.0200931.pdf, 10.1371_journal.pone.0200931.txt, LICENSE.txt (CC-BY).
+  - dataset_description.json: EthicsApprovals added (only fields that were missing).
+  - *_nirs.json: NIRSPlacementScheme added to 19 sidecar files (descriptive fields stated by the paper); no value from the data changed.
+  - README Known issues: 2 disagreement(s) between the paper and the data recorded; the data were kept.
+  - code/facts.json: facts from the paper/report appended with their provenance.
+
 1.0.2
   - README Known issues (fix1108 lane, coordinator item 10): each recording is the concatenation of the participant's neurofeedback sessions (release README.pdf: 30 sessions of 32 min, 'All 30 sessions of NF were concatenated into single files'). Test numbers: time base verified (10 Hz stated; 548,468-657,234 samples = 15.24-18.26 h per file, mean 16.41 h = 30 x 32.8 min); trials per file 897-962 (32 per session: 12 activation, 12 deactivation, 8 transfer; 30 transfer blocks in 12 files, 28-29 in 7); session boundaries are not marked in the release and the recordings are kept unsplit (a split is listed for a decision). Data unchanged.
 

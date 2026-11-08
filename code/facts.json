@@ -49,6 +49,131 @@
       "confidence": "paper",
       "source": "Hudak et al. 2018 doi:10.1371/journal.pone.0200931",
       "quote": "The interoptode distance was 3 cm."
+    },
+    "device.make": {
+      "value": "Hitachi",
+      "confidence": "paper",
+      "source": "paper doi:10.1371/journal.pone.0200931, Materials and methods > fNIRS neurofeedback setting, paragraph 13 (paper/report match 2026-11-08)",
+      "quote": "fNIRS feedback was recorded by means of the ETG-4000, continuous wave system (Hitachi Medical Co., Japan)",
+      "note": "paper/report match verdict agree: the deposited data agree"
+    },
+    "device.model": {
+      "value": "ETG-4000",
+      "confidence": "paper",
+      "source": "paper doi:10.1371/journal.pone.0200931, Materials and methods > fNIRS neurofeedback setting, paragraph 13 (paper/report match 2026-11-08)",
+      "quote": "fNIRS feedback was recorded by means of the ETG-4000, continuous wave system (Hitachi Medical Co., Japan)",
+      "note": "paper/report match verdict agree: the deposited data agree"
+    },
+    "device.sampling_rate_hz": {
+      "value": 10,
+      "confidence": "paper",
+      "source": "paper doi:10.1371/journal.pone.0200931, Materials and methods > fNIRS neurofeedback setting, paragraph 14 (paper/report match 2026-11-08)",
+      "quote": "Sampling rate was 10 Hz.",
+      "note": "paper/report match verdict agree: the deposited data agree"
+    },
+    "placement.n_sources": {
+      "value": 16,
+      "confidence": "paper",
+      "source": "paper doi:10.1371/journal.pone.0200931, Materials and methods > fNIRS neurofeedback setting, paragraph 14 (paper/report match 2026-11-08)",
+      "quote": "we used two 3×5 optode probesets (consisting of seven photodetectors and eight light emitters) resulting in 22 channels per probeset, and a total amount of 44 channels",
+      "note": "paper/report match verdict disagree: the deposited data show 44; the data were kept (8 emitters per probeset, two probesets)"
+    },
+    "placement.n_detectors": {
+      "value": 14,
+      "confidence": "paper",
+      "source": "paper doi:10.1371/journal.pone.0200931, Materials and methods > fNIRS neurofeedback setting, paragraph 14 (paper/report match 2026-11-08)",
+      "quote": "we used two 3×5 optode probesets (consisting of seven photodetectors and eight light emitters) resulting in 22 channels per probeset, and a total amount of 44 channels",
+      "note": "paper/report match verdict disagree: the deposited data show 44; the data were kept (7 detectors per probeset, two probesets)"
+    },
+    "placement.n_channels": {
+      "value": 44,
+      "confidence": "paper",
+      "source": "paper doi:10.1371/journal.pone.0200931, Materials and methods > fNIRS neurofeedback setting, paragraph 14 (paper/report match 2026-11-08)",
+      "quote": "we used two 3×5 optode probesets (consisting of seven photodetectors and eight light emitters) resulting in 22 channels per probeset, and a total amount of 44 channels",
+      "note": "paper/report match verdict agree: the deposited data agree"
+    },
+    "placement.sd_distance_mm": {
+      "value": 30,
+      "confidence": "paper",
+      "source": "paper doi:10.1371/journal.pone.0200931, Materials and methods > fNIRS neurofeedback setting, paragraph 14 (paper/report match 2026-11-08)",
+      "quote": "The interoptode distance was 3 cm.",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "placement.holder": {
+      "value": "two 3 x 5 optode probesets",
+      "confidence": "paper",
+      "source": "paper doi:10.1371/journal.pone.0200931, Materials and methods > fNIRS neurofeedback setting, paragraph 14 (paper/report match 2026-11-08)",
+      "quote": "we used two 3×5 optode probesets (consisting of seven photodetectors and eight light emitters)",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "placement.system": {
+      "value": "10-20",
+      "confidence": "paper",
+      "source": "paper doi:10.1371/journal.pone.0200931, Materials and methods > fNIRS neurofeedback setting, paragraph 14 (paper/report match 2026-11-08)",
+      "quote": "Probesets were oriented based on the international 10–20 system of electrode placement",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "placement.anchors_10_20": {
+      "value": [
+        "Fpz",
+        "T3",
+        "T4"
+      ],
+      "confidence": "paper",
+      "source": "paper doi:10.1371/journal.pone.0200931, Materials and methods > fNIRS neurofeedback setting, paragraph 14 (paper/report match 2026-11-08)",
+      "quote": "Fpz was marked as mid-point, whileT3 and T4 were used as the positions to place the rearmost channel in the lowest line of the respective probeset.",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "placement.regions": {
+      "value": [
+        "frontal regions",
+        "parietal regions",
+        "temporal regions",
+        "dorsolateral prefrontal cortex",
+        "inferior frontal gyrus"
+      ],
+      "confidence": "paper",
+      "source": "paper doi:10.1371/journal.pone.0200931, Materials and methods > fNIRS neurofeedback setting > caption, paragraph 15 (paper/report match 2026-11-08)",
+      "quote": "The probeset used for the feedback training covered frontal, parietal, and temporal regions.",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit (feedback channels over dlPFC (BA 9, 46) and IFG (BA 44, 45))"
+    },
+    "participants.n": {
+      "value": 19,
+      "confidence": "paper",
+      "source": "paper doi:10.1371/journal.pone.0200931, Materials and methods > Subjects, paragraph 11 (paper/report match 2026-11-08)",
+      "quote": "19 adults with ADHD completed 30 sessions of fNIRS–based neurofeedback (age M = 30.37 years, SD = 9.25; 6 female)",
+      "note": "paper/report match verdict agree: the deposited data agree (fNIRS group of a larger three-group study; 7 prescribed methylphenidate)"
+    },
+    "participants.age_mean": {
+      "value": 30.37,
+      "confidence": "paper",
+      "source": "paper doi:10.1371/journal.pone.0200931, Materials and methods > Subjects, paragraph 11 (paper/report match 2026-11-08)",
+      "quote": "19 adults with ADHD completed 30 sessions of fNIRS–based neurofeedback (age M = 30.37 years, SD = 9.25; 6 female)",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "participants.age_sd": {
+      "value": 9.25,
+      "confidence": "paper",
+      "source": "paper doi:10.1371/journal.pone.0200931, Materials and methods > Subjects, paragraph 11 (paper/report match 2026-11-08)",
+      "quote": "19 adults with ADHD completed 30 sessions of fNIRS–based neurofeedback (age M = 30.37 years, SD = 9.25; 6 female)",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "participants.age_unit": {
+      "value": "years",
+      "confidence": "paper",
+      "source": "paper doi:10.1371/journal.pone.0200931, Materials and methods > Subjects, paragraph 11 (paper/report match 2026-11-08)",
+      "quote": "(age M = 30.37 years, SD = 9.25; 6 female)",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "participants.population": {
+      "value": [
+        "adults",
+        "patients: ADHD (combined subtype)"
+      ],
+      "confidence": "paper",
+      "source": "paper doi:10.1371/journal.pone.0200931, Materials and methods > Subjects, paragraph 11 (paper/report match 2026-11-08)",
+      "quote": "All subjects were of the combined ADHD subtype",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
     }
   },
   "confidence_classes": {

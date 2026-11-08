@@ -59,5 +59,6 @@
       "Source": "Hudak et al. 2018 doi:10.1371/journal.pone.0200931",
       "Quote": "The interoptode distance was 3 cm."
     }
-  }
+  },
+  "NIRSPlacementScheme": "montage based on the 10-20 system, with reference to Fpz, T3, T4, over frontal regions, parietal regions, temporal regions (see README)"
 }

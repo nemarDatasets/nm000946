@@ -25,5 +25,8 @@
       "URL": "https://lifesciences.datastations.nl/citation?persistentId=doi:10.17026/DANS-XRK-HNHB"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1371/journal.pone.0200931)."
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1371/journal.pone.0200931).",
+  "EthicsApprovals": [
+    "The study (434/2010BO1) was approved by the local Ethics Committee of the Medical Faculty of the University and University Hospital of Tuebingen"
+  ]
 }

@@ -1,0 +1,9 @@
+Paper: Functionally disconnected: A look at how study design influences neurofeedback data and mechanisms in attention-deficit/hyperactivity disorder
+DOI: https://doi.org/10.1371/journal.pone.0200931
+Journal / year: PLoS ONE 2018
+File: 10.1371_journal.pone.0200931.pdf (sha256 90c8d4745ed09e3649d1e7b4e2720262b638984f5cdd8d8de0fffbcc69a176c2, 5983611 bytes), included unchanged.
+PDF downloaded from: https://pmc-oa-opendata.s3.amazonaws.com/PMC6086395.1/PMC6086395.1.pdf (publishedVersion (PMC)).
+PDF licence: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed. Source of the licence statement: NCBI PMC Article Datasets on AWS, metadata s3://pmc-oa-opendata/PMC6086395.1/PMC6086395.1.json field "license_code" = 'CC BY' (is_pmc_openaccess true).
+File: 10.1371_journal.pone.0200931.txt: plain text of the copy at https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=6086395 (publishedVersion (PMC)); spans flagged by the privacy screen replaced by "[screened]".
+Text licence: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed. Source of the licence statement: facts lane text/nm000946.meta.json (licence_of_this_copy), retrieved 2026-11-08T15:32:52Z.
+Please cite the paper; the licence terms above apply to these files.
