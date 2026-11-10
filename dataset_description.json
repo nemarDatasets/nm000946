@@ -28,5 +28,12 @@
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1371/journal.pone.0200931).",
   "EthicsApprovals": [
     "The study (434/2010BO1) was approved by the local Ethics Committee of the Medical Faculty of the University and University Hospital of Tuebingen"
+  ],
+  "Funding": [
+    "LEAD Graduate School & Research Network, GSC1028",
+    "IZKF Tübingen, 2115-0-0",
+    "Deutsche Forschungsgemeinschaft, FA361/21-1",
+    "Deutsche Forschungsgemeinschaft (DE), STR 597/7-1",
+    "Storz Medical AG"
   ]
 }
