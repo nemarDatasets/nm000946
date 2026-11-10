@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS neurofeedback training in adults with ADHD (Hudak et al. 2018)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 19 adults with ADHD (combined subtype) who completed 30 neurofeedback training sessions. Oxygenated hemoglobin signals were acquired at 10 Hz with a Hitachi ETG-4000 continuous-wave system using two 3x5 probesets (44 channels) over both hemispheres. The data are a BIDS-NIRS (SNIRF) conversion of the public DANS release and support research on neurofeedback mechanisms in ADHD.",
-  "methods_description": "Recordings were acquired with a Hitachi ETG-4000 continuous-wave fNIRS system at 10 Hz, using two 3x5 optode probesets (8 emitters and 7 detectors each, 22 channels per probeset) over the left and right hemispheres, with wavelengths of 695 and 830 nm. Hemoglobin (O2Hb) amplitudes are given in mM*mm. All 30 neurofeedback sessions per participant were concatenated into a single file with trigger codes.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 19 adults with combined-subtype ADHD who completed 30 neurofeedback training sessions. Oxygenated hemoglobin signals were recorded at 10 Hz over 44 channels covering two bilateral probesets with a Hitachi ETG-4000 system. The data were converted to BIDS-NIRS (SNIRF) from the public DANS release, with the sessions of each subject concatenated into a single run.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a Hitachi ETG-4000 (695 and 830 nm) at 10 Hz using two 3x5 optode probesets (22 channels each, left and right hemisphere). Oxygenated hemoglobin amplitudes (mM*mm) and trigger codes were exported as tables, and all 30 neurofeedback sessions per subject were concatenated into one file.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,18 +19,20 @@
       "term": "neurofeedback"
     },
     {
+      "term": "ADHD"
+    },
+    {
       "term": "Attention Deficit Disorder with Hyperactivity",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D001289"
     },
     {
+      "term": "Neurofeedback",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D058765"
+    },
+    {
       "term": "near-infrared spectroscopy"
-    },
-    {
-      "term": "oxygenated hemoglobin"
-    },
-    {
-      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -76,5 +78,26 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "4d1f9737809f59be98935786cdbd376dd0fe566b6433a431d42ce22bbf1fdb4b"
+  "funding_references": [
+    {
+      "funder_name": "Storz Medical AG"
+    },
+    {
+      "funder_name": "LEAD Graduate School & Research Network",
+      "award_number": "GSC1028"
+    },
+    {
+      "funder_name": "IZKF Tübingen",
+      "award_number": "2115-0-0"
+    },
+    {
+      "funder_name": "Deutsche Forschungsgemeinschaft",
+      "award_number": "FA361/21-1"
+    },
+    {
+      "funder_name": "Deutsche Forschungsgemeinschaft",
+      "award_number": "STR 597/7-1"
+    }
+  ],
+  "source_hash": "b624234f1f6fbdc8efc82207e0b98351b7e66ee568d1470e6a2061a993ada13c"
 }
