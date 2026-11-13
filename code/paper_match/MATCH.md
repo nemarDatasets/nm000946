@@ -2,7 +2,7 @@
 
 - Paper: Justin Hudak (first author) (2018). Functionally disconnected: A look at how study design influences neurofeedback data and mechanisms in attention-deficit/hyperactivity disorder. PLoS ONE. https://doi.org/10.1371/journal.pone.0200931
 - Association: confirmed (data statement: DANS record of the fNIRS neurofeedback data, with the draft of this paper attached / deposit ReferencesAndLinks https://doi.org/10.17026/dans-xr [...]; N: 19 adults with ADHD completed 30 neurofeedback sessions / deposit 19 sub-* folders, 19 recordings; task: fNIRS neurofeedback training of prefrontal O2Hb / deposit TaskName neurofeedback; device: Hitachi ETG-4000, 10 Hz, two 3x5 probesets, 44 channels / deposit Hitachi ETG-4000, 10 Hz, 44 channels (HbO table); authors: Hudak J et al. (PLOS ONE) / deposit Authors: Hudak, J.P.).
-- Match made by the facts lane against commit 0dc4099d16e80f6d128028e38ba6322fbace534d; written into the deposit by the paperenrich writer lane (subagent 9150a19c).
+- Checked against commit 0dc4099d16e8 of this dataset.
 - Licence of the copy used: CC-BY.
 - Quotes are verbatim from the paper/report; quotes that the privacy screen flags are withheld (source/page kept).
 - Verdicts: agree = same value; fill = stated by the paper/report, missing in the deposit; disagree = different value (the data are kept; see README Known issues).
