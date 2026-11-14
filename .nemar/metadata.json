@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS neurofeedback training in adults with ADHD (Hudak et al. 2018)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 19 adults with combined-subtype ADHD who completed 30 neurofeedback training sessions. Oxygenated hemoglobin signals were recorded at 10 Hz over 44 channels covering two bilateral probesets with a Hitachi ETG-4000 system. The data were converted to BIDS-NIRS (SNIRF) from the public DANS release, with the sessions of each subject concatenated into a single run.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a Hitachi ETG-4000 (695 and 830 nm) at 10 Hz using two 3x5 optode probesets (22 channels each, left and right hemisphere). Oxygenated hemoglobin amplitudes (mM*mm) and trigger codes were exported as tables, and all 30 neurofeedback sessions per subject were concatenated into one file.",
+  "title": "fNIRS neurofeedback training of prefrontal oxygenation in adults with ADHD (Hudak et al. 2018)",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 19 adults with combined-subtype ADHD who completed 30 sessions of prefrontal neurofeedback training. Oxygenated hemoglobin signals were recorded at 10 Hz from 44 channels over two probesets (left and right hemisphere) with a Hitachi ETG-4000 system. This is a BIDS-NIRS (SNIRF) conversion of the public DANS release, with all sessions concatenated into one run per subject.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a Hitachi ETG-4000 (695 and 830 nm) using two 3x5 optode probesets (8 emitters, 7 detectors, 22 channels each) at a 10 Hz sampling rate. Oxygenated hemoglobin concentration changes (mM*mm) and trigger codes were exported as tables, and the 30 neurofeedback sessions per participant were concatenated into one file.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,17 +22,15 @@
       "term": "ADHD"
     },
     {
+      "term": "prefrontal cortex"
+    },
+    {
+      "term": "oxygenated hemoglobin"
+    },
+    {
       "term": "Attention Deficit Disorder with Hyperactivity",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D001289"
-    },
-    {
-      "term": "Neurofeedback",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D058765"
-    },
-    {
-      "term": "near-infrared spectroscopy"
     }
   ],
   "related_identifiers": [
@@ -44,7 +42,7 @@
     {
       "identifier": "10.1371/journal.pone.0200931",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm000946",
@@ -55,6 +53,27 @@
       "identifier": "https://nemar.org/dataset/nm000946",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    }
+  ],
+  "funding_references": [
+    {
+      "funder_name": "Storz Medical AG"
+    },
+    {
+      "funder_name": "LEAD Graduate School & Research Network",
+      "award_number": "GSC1028"
+    },
+    {
+      "funder_name": "IZKF Tübingen",
+      "award_number": "2115-0-0"
+    },
+    {
+      "funder_name": "Deutsche Forschungsgemeinschaft",
+      "award_number": "FA361/21-1"
+    },
+    {
+      "funder_name": "Deutsche Forschungsgemeinschaft",
+      "award_number": "STR 597/7-1"
     }
   ],
   "resource_type_general": "Dataset",
@@ -78,26 +97,5 @@
     ".txt",
     ".zip"
   ],
-  "funding_references": [
-    {
-      "funder_name": "Storz Medical AG"
-    },
-    {
-      "funder_name": "LEAD Graduate School & Research Network",
-      "award_number": "GSC1028"
-    },
-    {
-      "funder_name": "IZKF Tübingen",
-      "award_number": "2115-0-0"
-    },
-    {
-      "funder_name": "Deutsche Forschungsgemeinschaft",
-      "award_number": "FA361/21-1"
-    },
-    {
-      "funder_name": "Deutsche Forschungsgemeinschaft",
-      "award_number": "STR 597/7-1"
-    }
-  ],
-  "source_hash": "b624234f1f6fbdc8efc82207e0b98351b7e66ee568d1470e6a2061a993ada13c"
+  "source_hash": "f26c0ecb4319052f59ab569b186bef14671de0d3335a7cec738ef634c5c4dd79"
 }
