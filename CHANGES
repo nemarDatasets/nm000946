@@ -1,3 +1,8 @@
+1.0.6
+  - Name changed to "fNIRS neurofeedback training of prefrontal oxygenation in adults with ADHD (Hudak et al. 2018)" (was "fNIRS neurofeedback training in adults with ADHD (Hudak et al. 2018)")
+  - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
+  - Paper DOI badge added to README (for the EEGDash 'Read paper' link)
+
 1.0.5
   - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
 
