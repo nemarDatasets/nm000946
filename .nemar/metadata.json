@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS neurofeedback training of prefrontal oxygenation in adults with ADHD (Hudak et al. 2018)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 19 adults with ADHD (combined subtype) who each completed 30 sessions of neurofeedback training of prefrontal oxygenation. Oxygenated hemoglobin signals were recorded at 10 Hz with a Hitachi ETG-4000 from two 22-channel probesets covering the left and right hemispheres. The data are a BIDS-NIRS (SNIRF) conversion of the public DANS data release that accompanies a study of how study design influences neurofeedback data and mechanisms in ADHD.",
-  "methods_description": "Recordings used a Hitachi ETG-4000 continuous-wave system with two 3x5 optode probesets (8 emitters and 7 detectors each, 22 channels per probeset, 44 channels total), 3 cm interoptode distance, wavelengths of 695 and 830 nm and a 10 Hz sampling rate. Oxygenated hemoglobin was exported in mM*mm with a trigger column. The 30 neurofeedback sessions of each participant were concatenated into a single recording.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 19 adults with combined-subtype ADHD who each completed 30 neurofeedback training sessions targeting prefrontal oxygenation. Only oxygenated hemoglobin (HbO) was released, recorded at 10 Hz with a Hitachi ETG-4000 over two 22-channel probesets covering the left and right hemispheres. The data are converted to BIDS-NIRS (SNIRF) from the public DANS release, with all 30 sessions of a subject concatenated into a single run (session boundaries are not marked).",
+  "methods_description": "Recordings used a Hitachi ETG-4000 continuous-wave system with two 3x5 optode probesets (22 channels each, 3 cm interoptode distance) at 10 Hz sampling rate. Oxygenated hemoglobin concentration changes (mM*mm) and trigger codes were exported as tables, and 30 neurofeedback sessions per participant were concatenated.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -47,7 +47,7 @@
     {
       "identifier": "10.1371/journal.pone.0200931",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm000946",
@@ -102,5 +102,5 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "f4d033e051fe9ad5162476f6bcf520fbd52440caced3a9d343313eb167d558d5"
+  "source_hash": "ba60cc2f012d5a5560858af955fb5093c117553348cb31c367b39bba447769a2"
 }
