@@ -1,4 +1,4 @@
-# code/ of this private NEMAR copy
+# code/ of this NEMAR deposit
 
 - conversion/scripts/: the fnirs_bids converter exactly as it was at commit 1859ec7664 (the commit that wrote this tree; GeneratedBy in dataset_description.json), with this dataset's config (conversion/scripts/fnirs_bids/configs/doi_10_17026_dans_xrk_hnhb.json when one was used).
 - conversion/inputs/: the census/plan records the converter reads for this dataset (file list, formats, metadata).
