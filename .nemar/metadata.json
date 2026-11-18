@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS neurofeedback training of prefrontal oxygenation in adults with ADHD (Hudak et al. 2018)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 19 adults with combined-subtype ADHD who completed 30 sessions of prefrontal neurofeedback training. Oxygenated hemoglobin signals were recorded at 10 Hz from 44 channels over two probesets (left and right hemisphere) with a Hitachi ETG-4000 system. This is a BIDS-NIRS (SNIRF) conversion of the public DANS release, with all sessions concatenated into one run per subject.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a Hitachi ETG-4000 (695 and 830 nm) using two 3x5 optode probesets (8 emitters, 7 detectors, 22 channels each) at a 10 Hz sampling rate. Oxygenated hemoglobin concentration changes (mM*mm) and trigger codes were exported as tables, and the 30 neurofeedback sessions per participant were concatenated into one file.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 19 adults with ADHD (combined subtype) who each completed 30 sessions of neurofeedback training of prefrontal oxygenation. Oxygenated hemoglobin signals were recorded at 10 Hz with a Hitachi ETG-4000 from two 22-channel probesets covering the left and right hemispheres. The data are a BIDS-NIRS (SNIRF) conversion of the public DANS data release that accompanies a study of how study design influences neurofeedback data and mechanisms in ADHD.",
+  "methods_description": "Recordings used a Hitachi ETG-4000 continuous-wave system with two 3x5 optode probesets (8 emitters and 7 detectors each, 22 channels per probeset, 44 channels total), 3 cm interoptode distance, wavelengths of 695 and 830 nm and a 10 Hz sampling rate. Oxygenated hemoglobin was exported in mM*mm with a trigger column. The 30 neurofeedback sessions of each participant were concatenated into a single recording.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -31,6 +31,11 @@
       "term": "Attention Deficit Disorder with Hyperactivity",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D001289"
+    },
+    {
+      "term": "Neurofeedback",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D058765"
     }
   ],
   "related_identifiers": [
@@ -42,7 +47,7 @@
     {
       "identifier": "10.1371/journal.pone.0200931",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm000946",
@@ -97,5 +102,5 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "f26c0ecb4319052f59ab569b186bef14671de0d3335a7cec738ef634c5c4dd79"
+  "source_hash": "f4d033e051fe9ad5162476f6bcf520fbd52440caced3a9d343313eb167d558d5"
 }
