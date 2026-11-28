@@ -2,10 +2,10 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Functional near-infrared spectroscopy Neurofeedback in ADHD",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 19 adults with combined-subtype ADHD who each completed 30 neurofeedback sessions. Data were acquired with a Hitachi ETG-4000 continuous-wave system using two 3x5 probesets (44 channels, 10 Hz) over both hemispheres. Oxygenated hemoglobin signals and trigger codes were converted to BIDS-NIRS (SNIRF), with all sessions of a subject concatenated into a single run.",
-  "methods_description": "Oxygenated hemoglobin (HbO) concentration changes (mM*mm, relative to the pre-measurement baseline) were recorded at 10 Hz with a Hitachi ETG-4000 continuous-wave fNIRS system. Two 3x5 optode probesets (8 emitters and 7 detectors each) with 3 cm interoptode distance covered the left and right hemispheres, giving 22 channels per probeset and 44 channels in total. Participants (19 adults with combined-subtype ADHD) completed 30 neurofeedback sessions. The depositors of the source release, not the BIDS converter, concatenated the 30 sessions of each subject into a single file, so session boundaries are not marked and each subject has one run of about 16 h. The source files are comma-separated tables without a header, one row per sample, with 45 columns: 22 left-hemisphere HbO channels, 22 right-hemisphere HbO channels and a trigger code column. The converter wrote these tables to SNIRF 1.1 and converted trigger codes to events. No signal was filtered, resampled, cropped or rescaled. The tables carry no probe layout, so source/detector indices are table channel numbers (S<k>_D<k>) rather than optode identities, and no optode positions are stored. The final row of each source table was truncated, containing 29 of 45 fields because the source file ends inside that row, and was dropped during conversion. Wavelengths (695 and 830 nm) are taken from the device specification, not from the dataset.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 19 adults with combined-subtype ADHD who completed 30 neurofeedback sessions. Data were acquired with a Hitachi ETG-4000 continuous-wave system using two 3x5 probesets over the left and right hemispheres (22 channels each, 10 Hz). The release provides oxygenated haemoglobin concentration changes, with all sessions concatenated per subject, converted to BIDS-NIRS (SNIRF) from the original public data release.",
+  "methods_description": "Continuous-wave fNIRS (Hitachi ETG-4000, 695 and 830 nm, 10 Hz sampling) was recorded with two 3x5 optode probesets (22 channels each) over left and right hemispheres during neurofeedback training. Thirty sessions per participant were concatenated into a single table, with trigger codes in an additional column. Values are oxygenated haemoglobin changes in mM*mm.",
   "license": "CC0-1.0",
-  "dataset_type": "raw",
+  "dataset_type": "derivative",
   "authors": {
     "Hudak, J.P.": {
       "orcid": "0000-0003-0342-7985"
@@ -16,12 +16,7 @@
       "term": "fNIRS"
     },
     {
-      "term": "Neurofeedback",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D058765"
-    },
-    {
-      "term": "ADHD"
+      "term": "neurofeedback"
     },
     {
       "term": "Attention Deficit Disorder with Hyperactivity",
@@ -34,7 +29,12 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "hemoglobin"
+      "term": "oxygenated hemoglobin"
+    },
+    {
+      "term": "Neurofeedback",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D058765"
     }
   ],
   "related_identifiers": [
@@ -102,5 +102,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "72864cdb3f54588c78f4af7532dbc692aa33a197f4516d50482fb01b26e8c6a0"
+  "source_hash": "4dc8104e5dc40f96fe6392727ae5b4c7a08010c8b1d24c85936a7add4f4068a6"
 }
