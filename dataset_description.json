@@ -1,7 +1,7 @@
 {
   "Name": "Functional near-infrared spectroscopy Neurofeedback in ADHD",
   "BIDSVersion": "1.10.0",
-  "DatasetType": "raw",
+  "DatasetType": "derivative",
   "License": "CC0-1.0",
   "Authors": [
     "Hudak, J.P."
@@ -12,6 +12,10 @@
     "https://doi.org/10.1371/journal.pone.0200931"
   ],
   "GeneratedBy": [
+    {
+      "Name": "Depositor processing (as released)",
+      "Description": "The release holds oxygenated haemoglobin (HbO) concentration changes and no measured light intensities; this copy converts the released values unchanged. Processing not described by the source: neither the repository record nor the files of the release say how these values were produced from the measured intensities. Source format as read by the converter: signal tables."
+    },
     {
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
       "Version": "1859ec7664",
@@ -36,5 +40,5 @@
     "Deutsche Forschungsgemeinschaft (DE), STR 597/7-1",
     "Storz Medical AG"
   ],
-  "Version": "1.0.10"
+  "Version": "1.0.11"
 }
