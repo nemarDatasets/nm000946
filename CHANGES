@@ -1,3 +1,6 @@
+1.0.12 2026-11-28
+  - SNIRF files: unknown optode positions stored as NaN instead of placeholder numbers.
+  - No data value was changed; README and *_nirs.json sidecars document the above.
 1.0.11 2026-11-28
   - DatasetType set to derivative: the release holds oxygenated haemoglobin (HbO) concentration changes, not measured light intensities. GeneratedBy now states what the source says about how the values were produced; README section 'Dataset type: derivative' added. No data file changed.
 1.0.10
