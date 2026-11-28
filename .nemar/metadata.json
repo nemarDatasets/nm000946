@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Functional near-infrared spectroscopy Neurofeedback in ADHD",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 19 adults with combined-subtype ADHD who completed 30 neurofeedback sessions. Data were acquired with a Hitachi ETG-4000 continuous-wave system using two 3x5 probesets over the left and right hemispheres (22 channels each, 10 Hz). The release provides oxygenated haemoglobin concentration changes, with all sessions concatenated per subject, converted to BIDS-NIRS (SNIRF) from the original public data release.",
-  "methods_description": "Continuous-wave fNIRS (Hitachi ETG-4000, 695 and 830 nm, 10 Hz sampling) was recorded with two 3x5 optode probesets (22 channels each) over left and right hemispheres during neurofeedback training. Thirty sessions per participant were concatenated into a single table, with trigger codes in an additional column. Values are oxygenated haemoglobin changes in mM*mm.",
+  "description": "Oxygenated haemoglobin (HbO) concentration changes recorded with a Hitachi ETG-4000 continuous-wave fNIRS system from 19 adults with combined-subtype ADHD. Each participant completed 30 neurofeedback sessions, which the depositors concatenated into a single recording per subject. The data are a BIDS-NIRS (SNIRF) conversion of the public DANS release, covering two 22-channel probesets over the left and right hemispheres. Only HbO is provided (no HbR and no measured light intensities). The source does not document how the HbO values were derived from the measured intensities, so they are converted unchanged and the processing is unknown.",
+  "methods_description": "fNIRS neurofeedback was recorded with a Hitachi ETG-4000 continuous-wave system at 10 Hz using two 3x5 optode probesets (22 channels each, left and right hemisphere; wavelengths 695 and 830 nm). Released values are HbO amplitudes in mM*mm relative to a pre-measurement baseline, with a trigger code column. The 30 sessions per subject were concatenated by the depositors.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -19,22 +19,25 @@
       "term": "neurofeedback"
     },
     {
-      "term": "Attention Deficit Disorder with Hyperactivity",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D001289"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "ADHD"
     },
     {
       "term": "oxygenated hemoglobin"
     },
     {
+      "term": "Attention Deficit Disorder with Hyperactivity",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001289"
+    },
+    {
       "term": "Neurofeedback",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D058765"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -102,5 +105,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "4dc8104e5dc40f96fe6392727ae5b4c7a08010c8b1d24c85936a7add4f4068a6"
+  "source_hash": "c44e666c10a1edba3c914896cf1b909b91a10295bfc13adc5cadd073da73f4f9"
 }
