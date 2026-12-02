@@ -25,7 +25,7 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.17026/dans-xrk-hnhb",
+      "DOI": "10.17026/dans-xrk-hnhb",
       "URL": "https://lifesciences.datastations.nl/citation?persistentId=doi:10.17026/DANS-XRK-HNHB"
     }
   ],
@@ -40,5 +40,5 @@
     "Deutsche Forschungsgemeinschaft (DE), STR 597/7-1",
     "Storz Medical AG"
   ],
-  "Version": "1.0.12"
+  "Version": "1.0.13"
 }
