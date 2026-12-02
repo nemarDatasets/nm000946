@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Functional near-infrared spectroscopy Neurofeedback in ADHD",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 19 adults with ADHD (combined subtype) who completed 30 neurofeedback sessions. Oxygenated haemoglobin concentration changes were recorded bilaterally with a Hitachi ETG-4000 at 10 Hz. This is a BIDS-NIRS (SNIRF) conversion of the public DANS data release, associated with a study on how study design influences neurofeedback data and mechanisms in ADHD.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a Hitachi ETG-4000 at 10 Hz using two 22-channel probesets over the left and right hemispheres. Each subject's 30 neurofeedback sessions were concatenated into a single table of oxygenated haemoglobin values with trigger codes, which was then converted to SNIRF.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 19 adults with ADHD (combined subtype) who completed 30 neurofeedback sessions. Oxygenated haemoglobin concentration changes were recorded at 10 Hz with a Hitachi ETG-4000 over two 22-channel probesets covering the left and right hemispheres. This is a BIDS-NIRS (SNIRF) conversion of the public DANS release, with the sessions concatenated into one recording per participant.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a Hitachi ETG-4000 at 10 Hz using two 22-channel probesets (left and right hemisphere) during neurofeedback training. Each participant completed 30 sessions. The release provides oxygenated haemoglobin changes in mM*mm and trigger codes. The sessions were concatenated by the depositors into one file per subject.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -27,17 +27,12 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D001289"
     },
     {
-      "term": "Neurofeedback",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D058765"
-    },
-    {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "oxygenated haemoglobin"
+      "term": "oxygenated hemoglobin"
     }
   ],
   "related_identifiers": [
@@ -92,17 +87,14 @@
     "11.52 GB (67 files)"
   ],
   "formats": [
-    ".17026_dans-xrk-hnhb/DL_DONE",
     ".json",
     ".md",
-    ".pdf",
     ".py",
     ".sh",
     ".snirf",
     ".tsv",
     ".txt",
-    ".yml",
-    ".zip"
+    ".yml"
   ],
-  "source_hash": "8564cec71fd265f27beda18bec43cca00df35253fe3dc419c3d22a82a042a13b"
+  "source_hash": "72f49aa9e73e08c7d0c42fb76bb113b596eb6af7a93316451f7004a33401d76c"
 }
