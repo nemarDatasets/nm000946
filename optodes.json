@@ -1,0 +1,5 @@
+{
+  "name": {
+    "Description": "Synthetic per-channel placeholder optode labels (S1..S44, D1..D44) required by BIDS-NIRS because the released DANS data provide only 44 channel time series and 44 channel midpoints (PS1.txt, PS2.txt) without a physical emitter-detector pairing table. The physical Hitachi ETG-4000 montage used two 3x5 probe sets of 8 emitters and 7 detectors each (16 physical sources, 14 physical detectors, 44 channels; doi:10.1371/journal.pone.0200931)."
+  }
+}

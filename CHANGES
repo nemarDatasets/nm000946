@@ -1,3 +1,8 @@
+1.0.14 2026-12-02
+  - Reconciled probe/optode metadata against published methods (10.1371/journal.pone.0200931: two 3x5 probe sets with 8 emitters and 7 detectors each = 16 sources, 14 detectors, 44 channels): removed misleading NIRSSourceOptodeCount=44 and NIRSDetectorOptodeCount=44 from all 19 *_nirs.json sidecars and added optodes.json, channels.json, and README reconciliation distinguishing channel midpoints (PS1.txt, PS2.txt) and synthetic per-channel BIDS placeholders from physical optodes without inventing an unverified mapping.
+  - Removed README.pdf, draft_paper_functionally_disconnected.pdf, DL_DONE, easy-migration.zip, and redundant raw sub*.txt files from sourcedata/dataverse_10.17026_dans-xrk-hnhb/ while retaining channel-midpoint tables PS1.txt/PS2.txt.
+  - Removed stale no-licence and private-copy boilerplate.
+
 1.0.13 2026-12-02
   - Enrichment: SourceDatasets DOI bare.
   - Enrichment: README citation section.

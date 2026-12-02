@@ -1,0 +1,8 @@
+{
+  "source": {
+    "Description": "Synthetic per-channel placeholder label (S1..S44 matching channels 1..44); physical 16-emitter pairing is not provided in the source release."
+  },
+  "detector": {
+    "Description": "Synthetic per-channel placeholder label (D1..D44 matching channels 1..44); physical 14-detector pairing is not provided in the source release."
+  }
+}

@@ -1,6 +1,6 @@
-# sourcedata of this private NEMAR copy
+# sourcedata of this NEMAR release
 
-## dataverse_10.17026_dans-xrk-hnhb/: the original release, exactly as downloaded
+## dataverse_10.17026_dans-xrk-hnhb/: selected provenance and metadata files from the source release
 
 - Source: dataverse doi:10.17026/dans-xrk-hnhb, DOI https://doi.org/10.17026/dans-xrk-hnhb, URL https://lifesciences.datastations.nl/citation?persistentId=doi:10.17026/DANS-XRK-HNHB
 - Title (repository metadata): Functional near-infrared spectroscopy Neurofeedback in ADHD
@@ -17,3 +17,6 @@ Every original file was screened (archives and office files member by member, HD
 - Dates and times: 2 included files contain date strings (acquisition dates/times as released by the authors). They are kept unchanged in sourcedata; the BIDS files of this copy carry no recording dates.
 - The BIDS validator does not read sourcedata/.
 
+## Omitted source files (2026-12-02)
+
+- Removed README.pdf, draft_paper_functionally_disconnected.pdf, DL_DONE, easy-migration.zip, and 19 redundant raw sub*.txt tables from sourcedata/dataverse_10.17026_dans-xrk-hnhb/. Retained PS1.txt, PS1_anatomy.txt, PS2.txt, and PS2_anatomy.txt (the 44 channel-midpoint MNI coordinates) alongside manifests; all 19 converted BIDS SNIRF recordings are preserved signal-identically and the complete original deposit remains at https://doi.org/10.17026/dans-xrk-hnhb.

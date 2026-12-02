@@ -2,8 +2,6 @@
   "TaskName": "neurofeedback",
   "SamplingFrequency": 10.0,
   "NIRSChannelCount": 44,
-  "NIRSSourceOptodeCount": 44,
-  "NIRSDetectorOptodeCount": 44,
   "RecordingDuration": 56974.1,
   "RecordingType": "continuous",
   "Manufacturer": "Hitachi",
@@ -61,5 +59,6 @@
     }
   },
   "NIRSPlacementScheme": "montage based on the 10-20 system, with reference to Fpz, T3, T4, over frontal regions, parietal regions, temporal regions (see README)",
-  "SNIRFContainerNotes": "Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered. mne.io.read_raw_snirf (MNE-Python 1.13.2) still does not open these files because of their content (a data type or chromophore set the released reader does not accept; see mne-tools/mne-python pull requests 14562 and 14608). h5py or a SNIRF library reads them; they pass the pysnirf2 validator."
+  "SNIRFContainerNotes": "Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered. mne.io.read_raw_snirf (MNE-Python 1.13.2) still does not open these files because of their content (a data type or chromophore set the released reader does not accept; see mne-tools/mne-python pull requests 14562 and 14608). h5py or a SNIRF library reads them; they pass the pysnirf2 validator.",
+  "OptodeLayoutNote": "Physical montage reported in Hudak et al. (2018, doi:10.1371/journal.pone.0200931): Hitachi ETG-4000 with two 3x5 probe sets, each having 8 emitters (sources) and 7 detectors (16 physical sources and 14 physical detectors total, forming 22 channels per probe set = 44 channels). The DANS source release (doi:10.17026/dans-xrk-hnhb) provides only 44 channel-level O2Hb time series and 44 channel-midpoint MNI coordinates (retained in sourcedata/dataverse_10.17026_dans-xrk-hnhb/PS1.txt and PS2.txt), without a physical emitter-to-detector pair mapping table. Accordingly, optodes.tsv entries S1..S44 and D1..D44 (all with n/a coordinates) are synthetic per-channel placeholders required by BIDS-NIRS rather than 44 physical sources and 44 physical detectors, and no unverified emitter-detector mapping or optode coordinates were invented."
 }
