@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Functional near-infrared spectroscopy Neurofeedback in ADHD",
-  "description": "Oxygenated haemoglobin (HbO) concentration changes recorded with a Hitachi ETG-4000 continuous-wave fNIRS system from 19 adults with combined-subtype ADHD. Each participant completed 30 neurofeedback sessions, which the depositors concatenated into a single recording per subject. The data are a BIDS-NIRS (SNIRF) conversion of the public DANS release, covering two 22-channel probesets over the left and right hemispheres. Only HbO is provided (no HbR and no measured light intensities). The source does not document how the HbO values were derived from the measured intensities, so they are converted unchanged and the processing is unknown.",
-  "methods_description": "fNIRS neurofeedback was recorded with a Hitachi ETG-4000 continuous-wave system at 10 Hz using two 3x5 optode probesets (22 channels each, left and right hemisphere; wavelengths 695 and 830 nm). Released values are HbO amplitudes in mM*mm relative to a pre-measurement baseline, with a trigger code column. The 30 sessions per subject were concatenated by the depositors.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 19 adults with ADHD (combined subtype) who completed 30 neurofeedback sessions. Oxygenated haemoglobin concentration changes were recorded bilaterally with a Hitachi ETG-4000 at 10 Hz. This is a BIDS-NIRS (SNIRF) conversion of the public DANS data release, associated with a study on how study design influences neurofeedback data and mechanisms in ADHD.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a Hitachi ETG-4000 at 10 Hz using two 22-channel probesets over the left and right hemispheres. Each subject's 30 neurofeedback sessions were concatenated into a single table of oxygenated haemoglobin values with trigger codes, which was then converted to SNIRF.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -22,9 +22,6 @@
       "term": "ADHD"
     },
     {
-      "term": "oxygenated hemoglobin"
-    },
-    {
       "term": "Attention Deficit Disorder with Hyperactivity",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D001289"
@@ -38,6 +35,9 @@
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "oxygenated haemoglobin"
     }
   ],
   "related_identifiers": [
@@ -89,14 +89,13 @@
     "nirs"
   ],
   "sizes": [
-    "7.76 GB (48 files)"
+    "11.52 GB (67 files)"
   ],
   "formats": [
     ".17026_dans-xrk-hnhb/DL_DONE",
     ".json",
     ".md",
     ".pdf",
-    ".png",
     ".py",
     ".sh",
     ".snirf",
@@ -105,5 +104,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "c44e666c10a1edba3c914896cf1b909b91a10295bfc13adc5cadd073da73f4f9"
+  "source_hash": "8564cec71fd265f27beda18bec43cca00df35253fe3dc419c3d22a82a042a13b"
 }
