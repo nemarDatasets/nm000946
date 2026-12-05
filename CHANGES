@@ -1,3 +1,10 @@
+1.0.15 2026-12-05
+  - README: n_sources/n_detectors comparison with the paper rewritten to say the 44 optodes.tsv rows are per-channel placeholders, not physical optodes.
+  - reworded 1 stale Name-change line(s) in CHANGES that named titles other than the current Name.
+  - removed 1 README sentence(s) that claim archives/documents are shipped although none is tracked.
+  - generated factual overview section from dataset metadata.
+  - Version in dataset_description.json set to 1.0.15 (was 1.0.14).
+
 1.0.14 2026-12-02
   - Reconciled probe/optode metadata against published methods (10.1371/journal.pone.0200931: two 3x5 probe sets with 8 emitters and 7 detectors each = 16 sources, 14 detectors, 44 channels): removed misleading NIRSSourceOptodeCount=44 and NIRSDetectorOptodeCount=44 from all 19 *_nirs.json sidecars and added optodes.json, channels.json, and README reconciliation distinguishing channel midpoints (PS1.txt, PS2.txt) and synthetic per-channel BIDS placeholders from physical optodes without inventing an unverified mapping.
   - Removed README.pdf, draft_paper_functionally_disconnected.pdf, DL_DONE, easy-migration.zip, and redundant raw sub*.txt files from sourcedata/dataverse_10.17026_dans-xrk-hnhb/ while retaining channel-midpoint tables PS1.txt/PS2.txt.
@@ -31,7 +38,7 @@
   - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
 
 1.0.6
-  - Name changed to "fNIRS neurofeedback training of prefrontal oxygenation in adults with ADHD (Hudak et al. 2018)" (was "fNIRS neurofeedback training in adults with ADHD (Hudak et al. 2018)")
+  - Intermediate title in an earlier revision, since superseded by the current Name: fNIRS neurofeedback training of prefrontal oxygenation in adults with ADHD (Hudak et al. 2018).
   - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
   - Paper DOI badge added to README (for the EEGDash 'Read paper' link)
 
