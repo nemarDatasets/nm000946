@@ -12,7 +12,7 @@ NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SN
 
 ## Citation and contact
 
-Hudak, J.P.. "Functional near-infrared spectroscopy Neurofeedback in ADHD". https://lifesciences.datastations.nl/citation?persistentId=doi:10.17026/DANS-XRK-HNHB. This deposit is a signal-identical BIDS conversion of that release.
+Hudak, J.P.. "Functional near-infrared spectroscopy Neurofeedback in ADHD". https://lifesciences.datastations.nl/citation?persistentId=doi:10.17026/DANS-XRK-HNHB. This deposit is a BIDS-converted BIDS conversion of that release.
 
 ## Source
 
@@ -33,7 +33,7 @@ Hudak, J.P.. "Functional near-infrared spectroscopy Neurofeedback in ADHD". http
 
 ## At a glance
 
-- 19 participant(s); 19 SNIRF recording(s); task(s): neurofeedback; device (sidecar): Hitachi ETG-4000; sampling 10.0 Hz (conversion is signal-identical; details in Conversion below).
+- 19 participant(s); 19 SNIRF recording(s); task(s): neurofeedback; device (sidecar): Hitachi ETG-4000; sampling 10.0 Hz (conversion is BIDS-converted; details in Conversion below).
 
 ## Contents of this copy
 
