@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Functional near-infrared spectroscopy Neurofeedback in ADHD",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 19 adults with combined-subtype ADHD who each completed 30 neurofeedback sessions. Oxygenated haemoglobin concentration changes were recorded over bilateral probesets (22 channels each) with a Hitachi ETG-4000 at 10 Hz. This is a BIDS-NIRS (SNIRF) conversion of a public DANS data release, with the values left unchanged.",
-  "methods_description": "Oxygenated haemoglobin changes were recorded with a Hitachi ETG-4000 continuous-wave system at 10 Hz. Two probesets covered the left and right hemispheres, 22 channels each, and trigger codes were recorded alongside. The 30 neurofeedback sessions of each participant were concatenated into a single recording per subject.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 19 adults with ADHD (combined subtype) who completed 30 neurofeedback sessions. Oxygenated haemoglobin concentration changes were recorded with a Hitachi ETG-4000 at 10 Hz over left and right probesets of 22 channels each. This is a BIDS-NIRS (SNIRF) derivative conversion of a public DANS data release, with the sessions of each participant concatenated into one recording.",
+  "methods_description": "Oxygenated haemoglobin (HbO) concentration changes were recorded with a Hitachi ETG-4000 continuous-wave NIRS system at 10 Hz. Two probesets of 22 channels each covered the left and right hemispheres, with trigger codes marking events. Participants completed 30 neurofeedback sessions, which the depositors concatenated into a single file per subject.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -17,9 +17,6 @@
     },
     {
       "term": "neurofeedback"
-    },
-    {
-      "term": "ADHD"
     },
     {
       "term": "Attention Deficit Disorder with Hyperactivity",
@@ -96,5 +93,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "a73187879c8f83bc13c7784e76d38ace69607f1dca119b3af8b979157f7c1fa6"
+  "source_hash": "ea87253129e18280225185f1a615af497461d15735dae5ecbc7611b2540eed61"
 }
