@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Functional near-infrared spectroscopy Neurofeedback in ADHD",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 19 adults with combined-subtype ADHD who each completed 30 neurofeedback sessions. Oxygenated haemoglobin concentration changes were recorded with a Hitachi ETG-4000 at 10 Hz over left and right probesets (22 channels each). The data are a BIDS-NIRS (SNIRF) conversion of a public DANS data release, with the sessions concatenated into one run per participant.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a Hitachi ETG-4000 at 10 Hz from two 22-channel probesets, one over each hemisphere, during neurofeedback training. The release provides oxygenated haemoglobin changes (mM*mm) and trigger codes. All 30 sessions per subject were concatenated into a single file by the depositors.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 19 adults with combined-subtype ADHD who each completed 30 neurofeedback sessions. Oxygenated haemoglobin concentration changes were recorded over bilateral probesets (22 channels each) with a Hitachi ETG-4000 at 10 Hz. This is a BIDS-NIRS (SNIRF) conversion of a public DANS data release, with the values left unchanged.",
+  "methods_description": "Oxygenated haemoglobin changes were recorded with a Hitachi ETG-4000 continuous-wave system at 10 Hz. Two probesets covered the left and right hemispheres, 22 channels each, and trigger codes were recorded alongside. The 30 neurofeedback sessions of each participant were concatenated into a single recording per subject.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -27,9 +27,9 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D001289"
     },
     {
-      "term": "Neurofeedback",
+      "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D058765"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
       "term": "oxygenated hemoglobin"
@@ -96,5 +96,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "9842afbfbda4588169e910ff93cf8d4252183e74e11855fbf2ef45a090e2003d"
+  "source_hash": "a73187879c8f83bc13c7784e76d38ace69607f1dca119b3af8b979157f7c1fa6"
 }
