@@ -1,5 +1,7 @@
 # Functional near-infrared spectroscopy Neurofeedback in ADHD
 
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+
 ## What this dataset is
 
 BIDS (derivative) fNIRS dataset: Functional near-infrared spectroscopy Neurofeedback in ADHD. This deposit contains 19 participant(s); 19 SNIRF recording(s); task(s): neurofeedback. Source record: https://lifesciences.datastations.nl/citation?persistentId=doi:10.17026/DANS-XRK-HNHB.

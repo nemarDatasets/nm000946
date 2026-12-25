@@ -1,4 +1,5 @@
 1.0.17 2026-12-11
+  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Cure .gitattributes, regular-Git BrainVision headers, and 4-file derivatives/neuralreport/ QC.
 
 1.0.16 2026-12-11
