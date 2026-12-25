@@ -1,7 +1,7 @@
 {
  "id": "doi_10_17026_dans_xrk_hnhb",
  "qc_version": "qc-1",
- "tree": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/doi_10_17026_dans_xrk_hnhb/bids",
+ "tree": "<workspace>/fnirs-bids-20261104/work/doi_10_17026_dans_xrk_hnhb/bids",
  "n_recordings": 19,
  "n_read": 19,
  "read_errors": [],

@@ -1,133 +1,90 @@
 # Functional near-infrared spectroscopy Neurofeedback in ADHD
 
-The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+## Overview
 
-## What this dataset is
+This is a BIDS-NIRS derivative dataset (BIDS 1.10.0, SNIRF). It holds oxygenated haemoglobin (O2Hb) recordings of 19 adults with ADHD who completed fNIRS neurofeedback training of the prefrontal cortex.
 
-BIDS (derivative) fNIRS dataset: Functional near-infrared spectroscopy Neurofeedback in ADHD. This deposit contains 19 participant(s); 19 SNIRF recording(s); task(s): neurofeedback. Source record: https://lifesciences.datastations.nl/citation?persistentId=doi:10.17026/DANS-XRK-HNHB.
-[![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1371%2Fjournal.pone.0200931-blue)](https://doi.org/10.1371/journal.pone.0200931)
+- 19 participants, 19 recordings (one per participant), 311.751 hours in total.
+- 44 O2Hb channels per recording, sampled at 10 Hz.
+- Device: Hitachi ETG-4000.
+- Task label `neurofeedback`. Events: 17,952 trial triggers.
 
-NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
-## Dataset type: derivative
-- dataset_description.json says DatasetType "derivative" because the release holds oxygenated haemoglobin (HbO) concentration changes, not measured light intensities. The values are those of the release, unchanged.
-- Processing not described by the source: neither the repository record nor the files of the release say how these values were produced from the measured intensities. Source format as read by the converter: signal tables.
-
-## Citation and contact
-
-Hudak, J.P.. "Functional near-infrared spectroscopy Neurofeedback in ADHD". https://lifesciences.datastations.nl/citation?persistentId=doi:10.17026/DANS-XRK-HNHB. This deposit is a BIDS-converted BIDS conversion of that release.
+DatasetType is `derivative` because the released values are concentration changes multiplied by path length (mmol*mm), not measured light intensities. The source does not describe how they were computed.
 
 ## Source
 
-- Repository: dataverse (doi:10.17026/dans-xrk-hnhb)
-- Dataset DOI: https://doi.org/10.17026/dans-xrk-hnhb
+- Dataset: Hudak, J.P. Functional near-infrared spectroscopy Neurofeedback in ADHD. DANS Data Station Life Sciences. Version 2.1.
+- DOI: https://doi.org/10.17026/dans-xrk-hnhb
 - URL: https://lifesciences.datastations.nl/citation?persistentId=doi:10.17026/DANS-XRK-HNHB
-- Creators (repository metadata): Hudak, J.P.
-- Publication year: 2018
-- Licence stated by the source: CC0-1.0
-- Associated paper: doi:10.1371/journal.pone.0200931 (Functionally disconnected: A look at how study design influences neurofeedback data and mechanisms in attention-deficit/hyperactivity disorder) [repository metadata (unknown)]
+- Paper: https://doi.org/10.1371/journal.pone.0200931
 
+## Probe layout: channels are not physical optodes
 
-## Licence and ethics status (2026-12-01)
+The paper describes two 3x5 probe sets, one per hemisphere. Each has 8 light emitters and 7 detectors, 3 cm apart, which gives 22 channels per probe set. In total there are 16 emitters, 14 detectors and 44 channels.
 
-- Licence recorded for this deposit: CC0-1.0 (matching the open licence declared by the source repository).
-- Ethics approvals recorded in dataset_description.json: The study (434/2010BO1) was approved by the local Ethics Committee of the Medical Faculty of the University and University Hospital of Tuebingen.
+The release gives one signal column per channel, and MNI coordinates of the 44 channel midpoints (`PS1.txt` and `PS2.txt`). It does not say which emitter and which detector form each channel, and it gives no optode coordinates. This dataset therefore does the following:
 
+- `S1` to `S44` and `D1` to `D44` in `optodes.tsv` and `channels.tsv` are placeholders, one pair per channel, because the format needs a source and a detector for every channel. They are not 44 physical sources and 44 physical detectors.
+- Their coordinates are n/a. Channel midpoints are not entered as optode positions.
+- `*_nirs.json` gives no source or detector count, and explains the layout in `OptodeLayoutNote`. `optodes.json` and `channels.json` say the same.
+- No emitter-detector mapping was invented. The mapping is missing from the release.
 
-## At a glance
+Channels 1 to 22 are the left probe set (PS1) and channels 23 to 44 are the right probe set (PS2), in the order of the release.
 
-- 19 participant(s); 19 SNIRF recording(s); task(s): neurofeedback; device (sidecar): Hitachi ETG-4000; sampling 10.0 Hz (conversion is BIDS-converted; details in Conversion below).
+## What is included and what is not
 
-## Contents of this copy
+Included: the signals and triggers of all 19 participant files of the release (`sub1.txt` to `sub19.txt`).
 
-- Recordings converted: 19 of 19 selected (table files in the release); subjects: 19; total duration: 311.751 h.
-- fNIRS recording files found by the census, by format: {'table': 19}. Only the table files were converted.
-- Other files in the release, not converted (file type: count, from the census inventory): {'xml': 4, 'pdf': 2, '': 1}. They stay available from the source repository.
-- PS1.txt / PS2.txt (MNI coordinates of the 22 channel midpoints of the left / right probeset), PS1_anatomy.txt / PS2_anatomy.txt (most probable Brodmann area per channel), README.pdf, draft_paper_functionally_disconnected.pdf and the DANS easy-migration.zip metadata are not converted.
-- Tasks (BIDS task labels): neurofeedback.
-- Device (census): Hitachi ETG-4000.
-- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWHBO': 836}. channels.tsv units are n/a unless the SNIRF file states a dataUnit or the Data provenance section below gives the unit.
+Not included, and available from DANS: the original text files, the channel-midpoint and Brodmann-area tables (`PS1.txt`, `PS2.txt`, `PS1_anatomy.txt`, `PS2_anatomy.txt`), the release README, the draft paper, and the archive metadata file.
+
+## File layout
+
+- `sub-<label>/nirs/`: one folder per participant with the recording (`*_task-neurofeedback_nirs.snirf`), its description (`*_nirs.json`), the channel table (`*_channels.tsv`), the events (`*_events.tsv`), the optode table (`*_optodes.tsv`) and the coordinate system file (`*_coordsystem.json`).
+- `participants.tsv` and `participants.json`: participant table and column descriptions.
+- `channels.json`, `optodes.json` and `task-neurofeedback_events.json`: descriptions that apply to all participants.
+- `code/`: conversion code, facts and checks. `derivatives/neuralreport/`: signal quality report.
 
 ## Participants
 
-- participants.tsv lists the 19 converted subjects. Only participant_id is given as a column; see the notes below for what the release states about the participants.
-- 19 adults with ADHD (combined subtype) who completed 30 fNIRS neurofeedback sessions (Hudak et al. 2018). Group summary only (README.pdf): age M = 30.37 years, SD = 9.25; 6 female; 7 prescribed methylphenidate.
+`participants.tsv` lists the 19 participants without further columns, because the release gives only group values: mean age 30.37 years (SD 9.25), 6 female, 7 prescribed methylphenidate.
 
 ## Conversion
 
-- signal tables were written to SNIRF 1.1. Hemoglobin columns became processed channels (SNIRF dataType 99999 with dataTypeLabel HbO/HbR; BIDS types NIRSCWHBO/NIRSCWHBR); values are unchanged. The tables carry no probe pair list, so source/detector indices are the channel numbers of the export (S<k>_D<k>), not optode identities; no positions are stored (optodes n/a). Event codes from the marker (or Task) column became stim groups.
-- Each subject file sub<N>.txt is a comma-separated table without header, one row per sample at 10 Hz and 45 columns: columns 1-22 hold oxygenated hemoglobin (O2Hb) of the left-hemisphere probeset (PS1 CH1-CH22), columns 23-44 O2Hb of the right-hemisphere probeset (PS2 CH1-CH22) and column 45 the trigger code (README.pdf: "the first 22 rows of which contain the raw NIRS data ... from the left-hemisphere probset. The second 22 rows contain the data from the right-hemisphere probeset ... The 45th row contains the triggers"; the README calls the sample axis 'columns', the files store samples as rows). Converted channel k (S<k>_D<k>) is table column k: k = 1-22 is left CH k, k = 23-44 is right CH k-22. All 30 neurofeedback sessions of a subject were concatenated by the depositors into one file (README: "All 30 sessions of NF were concatenated into single files for convenience"); the session boundaries are not marked, so each subject has one run of about 16 h.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
-- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
-- 0 of 19 converted files open with mne.io.read_raw_snirf (MNE-Python).
-- Notes from the readers: hemoglobin values are in mM.mm (concentration x path length) as released (stated by the data release (release README.pdf (DANS doi:10.17026/dans-xrk-hnhb))); SNIRF dataUnit left out because SNIRF/MNE have no such unit; channels.tsv units states it; probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from from the device specification, not the dataset (Scholkmann et al. 2014 NeuroImage 85:6-27 Table 1 (compiled from company websites), https://www.zora.uzh.ch/server/api/core/bitstreams/06118426-c9d5-412c-ad3f-f); signal table without a probe layout: source/detector indices are the table channel numbers; stimulus names mapped to one spelling per trigger code (dataset config trial_type_map); the last table row has 29 of 45 fields (the source file ends inside that row); it is not converted; time = sample index / 10 Hz (release README.pdf: "Each column of the data represents one sampling point (10Hz) of oxygenated hemoglobin"; Hudak et al. 2018 PLoS ONE doi:10.1371/journal.pone.0200931 Methods: "Sampling rate was set to 10 Hz.").
+- The released values were written to SNIRF unchanged: no filtering, resampling, cropping or rescaling.
+- The file of sub-16 ends in the middle of its last row in the release. That incomplete sample is not converted.
+- Conversion code is in `code/`; see `code/README`.
 
-## Data provenance
+## Units
 
-Acquisition facts that the recording files do not state, with where each value comes from. Confidence: stated (the release), paper (associated paper), device-spec (manufacturer specification of the named model), software-convention (documented export convention of the software that wrote the files), derived-from-data (a test on the data).
-
-| Fact | Value | Source | Quote | Confidence |
-|---|---|---|---|---|
-| Hemoglobin unit | mM*mm | release README.pdf (DANS doi:10.17026/dans-xrk-hnhb) | Each column of the data represents one sampling point (10Hz) of oxygenated hemoglobin, with amplitude in mmol*mm relative to the pre-measurement baseline. | stated |
-| Sampling frequency (Hz) | 10 | release README.pdf; Hudak et al. 2018 PLoS ONE 13(8):e0200931, doi:10.1371/journal.pone.0200931 (draft copy in the release) | Each column of the data represents one sampling point (10Hz) // Sampling rate was set to 10 Hz. | stated |
-| Device | Hitachi ETG-4000 | release README.pdf; Hudak et al. 2018 doi:10.1371/journal.pone.0200931 | recorded from Hitachti's ETG-4000 Continuous Wave NIRS machine // fNIRS feedback was recorded by means of the ETG-4000, continuous wave system (Hitachi Medical Co., Japan) | stated |
-| Wavelengths (nm) | 695, 830 | Scholkmann et al. 2014 NeuroImage 85:6-27 Table 1 (compiled from company websites), https://www.zora.uzh.ch/server/api/core/bitstreams/06118426-c9d5-412c-ad3... | D5 / ETG-4000 / (Hitachi), Japan / 10 / 18 / 8 / f / 20/30 / Laser / 695, 830 / APD / Raw // Light source: Laser diodes of two wavelengths (695nm and 830 nm) | device-spec |
-| Channel kinds | HbO only (44 channels) + trigger column | release README.pdf | the first 22 rows of which contain the raw NIRS data ... from the left-hemisphere probset. The second 22 rows contain the data from the right-hemisphere probeset. Each column of the data represents one sampling point (10Hz) of oxygenated hemoglobin ... The 45th row contains the triggers at each sampling point. | stated |
-| Channel layout | two 3x5 probesets (8 emitters, 7 detectors, 22 channels each; left = channels... | Hudak et al. 2018 doi:10.1371/journal.pone.0200931 Methods; release README.pdf section 3 | we used two 3×5 optode probesets (consisting of respectively seven photodetectors and eight light emitters) resulting in 22 channels per probeset and a total amount of 44 channels // PS1 is the left hemisphere (the first 22 channels in the subject files) and PS2 is the right hemisphere (the second 22 channels). | paper |
-| Path length | sd_distance_mm=30; dpf=None | Hudak et al. 2018 doi:10.1371/journal.pone.0200931 | The interoptode distance was 3 cm. | paper |
-
-- Flag: Wavelengths (nm) not stated by the release or its paper; the value comes from the device specification, a software convention or a test on the data (see Confidence), not from the dataset.
-- Hemoglobin values are in mM.mm (concentration change x optical path length), as released. SNIRF has no dataUnit for this, so the SNIRF files carry none and mne.io.read_raw_snirf reads the values unscaled; channels.tsv states mM.mm. To get a concentration change, divide by the path length (source-detector distance x DPF): mmol*mm = mM*mm (concentration change x optical path length, Hitachi ETG-4000 output); written as channels.tsv unit mM.mm, values as released.
-- Wavelengths (nm): nominal ETG-4000 wavelengths; neither the release nor the paper states them; the release holds O2Hb only
-
-## Known issues
-
-- 19 of 19 converted files do not open with mne.io.read_raw_snirf (MNE-Python): MNE error: ValueError: At least two chromophore must exist in info, got [np.str_('hbo')] (the BIDS validator accepts them).
-- Single chromophore: this dataset holds HbO (oxygenated haemoglobin) only, with no HbR and no raw intensity or optical density, so it cannot be used for HbO/HbR-pair analyses (for example HbO-HbR correlation, CBSI or pair-based channel-quality checks). MNE-Python refuses haemoglobin files with one chromophore ('At least two chromophore must exist'); the files pass a single-chromophore load check (mne_bids.read_raw_bids with MNE's HbO/HbR pair check replaced by a check that every signal channel is HbO) and open with any SNIRF/HDF5 reader.
-- The values are O2Hb amplitudes in mmol*mm relative to the pre-measurement baseline as stated by the README (concentration change x unknown optical path length, the Hitachi ETG-4000 convention); they cannot be converted to molar without a path length, so channels.tsv units states mM.mm and SNIRF dataUnit is left out.
-- Some recordings contain large transients (absolute O2Hb up to ~67 mmol*mm in sub19, ~40 in several subjects against a mean absolute value of 0.2-0.6), kept as released.
-- sub16.txt (same size in the DANS file list, 214,495,232 bytes) ends inside its last row (29 of 45 fields, the last cell cut to '0.', no final newline): that partial sample is not converted, so sub-16 has 569,741 samples.
-- Concatenated sessions: each sub-<k> file holds all neurofeedback sessions of the participant concatenated into one recording (release README.pdf: 'who complete 30, 32-minute sessions of NIRS-based NF' and 'All 30 sessions of NF were concatenated into single files for convenience'). The time base is right (10 Hz, stated by the release README and the paper): the 19 recordings last 15.24-18.26 h (mean 16.41 h = 30 x 32.8 min). Session boundaries are not marked in the files. A session holds 32 trials (12 activation, 12 deactivation and 8 transfer trials in its middle): 12 of the 19 files hold 959-962 trials (30 sessions), the other 7 hold 897-941 trials (28-29 sessions' worth). This copy keeps one run per participant; the trial sequence in events.tsv (trial_type) shows where sessions change.
-- Paper/report check, placement.n_sources: the paper states 16 (doi:10.1371/journal.pone.0200931, Materials and methods > fNIRS neurofeedback setting, paragraph 14); the optodes table of the deposit lists 44 entries S1..S44 because BIDS-NIRS needs one source and one detector per channel; these are synthetic per-channel placeholders for the 44 channels (22 per probe set), not 44 physical sources. The physical layout is 16 emitters and 14 detectors (8 + 7 per probe set), as the paper states; the release holds no emitter-detector mapping and none was invented. The signal data were kept as released.
-- Paper/report check, placement.n_detectors: the paper states 14 (doi:10.1371/journal.pone.0200931, Materials and methods > fNIRS neurofeedback setting, paragraph 14); the optodes table of the deposit lists 44 entries D1..D44 as synthetic per-channel placeholders (see the sources note above), not 44 physical detectors; the physical layout is 14 detectors (7 per probe set), as the paper states. The signal data were kept as released.
-
-## Optode positions
-
-- The converted recording files carry no optode positions. Probe layouts or positions kept in other files of the release (for example probeInfo.mat or layout files) are not converted; optodes.tsv lists the optodes with n/a coordinates.
+- The release README states the unit: "amplitude in mmol*mm relative to the pre-measurement baseline". `channels.tsv` writes it as mM.mm. The SNIRF files have no `dataUnit` field, because the unit is a concentration multiplied by a path length.
+- The numbers in the SNIRF files are the numbers of the release. All samples of all 44 channels in all 19 recordings were compared with `sub1.txt` to `sub19.txt` of version 2.1, and they are identical.
+- The check in `code/qc/` flags the unit because it compares the values with typical concentrations in uM and does not account for the path length. The median channel standard deviation is 0.44 mmol*mm. This flag does not show an error of the stated unit, and it does not confirm the unit either. No value was rescaled.
+- The values cannot be converted to a concentration without the optical path length, which the release does not give.
 
 ## Events
 
-- 17952 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
-- Trigger codes from column 45 (one sample per trial onset; README.pdf): 1 activation trial, 2 deactivation trial, 3 activation transfer trial, 4 deactivation transfer trial (0 = no trigger, not an event). Hudak et al. 2018: feedback blocks of 12 regulation trials of 30 s (up- or down-regulation of prefrontal O2Hb with continuous visual feedback) and an 8-trial transfer block without continuous feedback per session. The release does not state which point of the trial the trigger marks or the trial durations of each code, so durations are n/a. Per subject about 360 activation, 360 deactivation, 120 activation-transfer and 120 deactivation-transfer triggers.
+The triggers are column 45 of the released files: 1 activation, 2 deactivation, 3 activation transfer, 4 deactivation transfer. The code is given by name in `trial_type`; `value` holds the SNIRF stimulus amplitude (1.0), not the code. Durations are n/a because the release does not state them for each trigger code.
 
-## Known gaps
+## Known limitations
 
-- Only oxygenated hemoglobin (O2Hb) is released (README: "oxygenated hemoglobin"); no deoxygenated hemoglobin and no raw light intensities..
-- No optode layout in the release: source/detector indices are the table channel numbers 1-44 (two Hitachi 3x5 probesets of 8 emitters and 7 detectors, 22 channels each, 3 cm interoptode distance per Hudak et al. 2018); the channel MNI coordinates (PS1.txt, PS2.txt) are not written as optode positions..
-- Session boundaries inside the concatenated 30-session recording are not marked; sample times are sample index / 10 Hz over the concatenation, not wall-clock time..
-- Participant-level data (age, sex, medication) are given only as group summaries (README: age M = 30.37, SD = 9.25; 6 female; 7 prescribed methylphenidate); no per-subject table..
+- The depositors joined all sessions of a participant into one file, and the session boundaries are not marked. Each recording is therefore 15.24 to 18.26 hours long, and its time axis is not clock time.
+- The release says that each participant completed 30 sessions of 32 trials (960 trials). Twelve files hold 959 to 962 trials; the other seven hold 897 to 941.
+- Only O2Hb is released. MNE-Python 1.13.2 does not open SNIRF files that have HbO without HbR; h5py and SNIRF libraries do.
+- Some recordings contain large transients (up to about 67 mmol*mm in sub-19), kept as released.
+- The wavelengths in the SNIRF files (695 and 830 nm) are the nominal values of the device, not stated by the release or the paper.
 
-## Source data, code and quality checks (version 1.0.1)
+## Quality report
 
-- sourcedata/dataverse_10.17026_dans-xrk-hnhb/: provenance, channel-midpoint coordinate tables (PS1.txt, PS2.txt, PS1_anatomy.txt, PS2_anatomy.txt), and manifest files from the source release (PDFs, DL_DONE, and redundant raw sub*.txt tables omitted; full release at https://doi.org/10.17026/dans-xrk-hnhb) (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
-- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
-- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
-- code/qc/: unit check FLAG (hbo: declared unit implies median SD 1.73e+03 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+3); declared unit implies median SD 1.97e+03 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+3)); channel layout CONSISTENT, 0 outlier recordings.
+`derivatives/neuralreport/` holds an automated signal quality report. MNE-Python was run for it with its HbO/HbR pairing check switched off, because the release has no HbR. `code/qc/` holds the unit and channel checks.
 
-## Paper and verification
+## Licence
 
-- Paper: Justin Hudak (first author) (2018). Functionally disconnected: A look at how study design influences neurofeedback data and mechanisms in attention-deficit/hyperactivity disorder. PLoS ONE. https://doi.org/10.1371/journal.pone.0200931
-- Association with this dataset: confirmed (data statement: DANS record of the fNIRS neurofeedback data, with the draft of this paper attached / deposit ReferencesAndLinks https://doi.org/10.17026/dans-xr [...]; N: 19 adults with ADHD completed 30 neurofeedback sessions / deposit 19 sub-* folders, 19 recordings; task: fNIRS neurofeedback training of prefrontal O2Hb / deposit TaskName neurofeedback; device: Hitachi ETG-4000, 10 Hz, two 3x5 probesets, 44 channels / deposit Hitachi ETG-4000, 10 Hz, 44 channels (HbO table); authors: Hudak J et al. (PLOS ONE) / deposit Authors: Hudak, J.P.).
-- Checked against this deposit at commit 0dc4099d16e8 (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
-- Agrees (5): device.make (Hitachi); device.model (ETG-4000); device.sampling_rate_hz (10); placement.n_channels (44); participants.n (19).
-- Filled in from the paper (2): NIRSPlacementScheme = montage based on the 10-20 system, with reference to Fpz, T3, T4, over frontal regions, parietal regions, temporal regio [...] in *_nirs.json (19 files) (doi:10.1371/journal.pone.0200931, Materials and methods > fNIRS neurofeedback setting, paragraph 14; rule: descriptive); EthicsApprovals = The study (434/2010BO1) was approved by the local Ethics Committee of the Medical Faculty of the University and Universi [...] in dataset_description.json (doi:10.1371/journal.pone.0200931, Materials and methods, paragraph 10).
-- Stated by the paper, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (7): placement.sd_distance_mm (30); placement.holder (two 3 x 5 optode probesets); placement.regions (frontal regions, parietal regions, temporal regions, dorsolateral prefrontal cor [...]); participants.age_mean (30.37); participants.age_sd (9.25); participants.age_unit (years); participants.population (adults, patients: ADHD (combined subtype)).
-- Differs in form only (2): placement.n_sources: the optodes table lists 44 per-channel placeholder sources, the paper states 16 physical emitters; placement.n_detectors: 44 per-channel placeholder detectors against 14 physical detectors in the paper. The 44 channels agree with the paper; see Probe layout and optode reconciliation.
-- Ethics (paper): "The study (434/2010BO1) was approved by the local Ethics Committee of the Medical Faculty of the University and University Hospital of Tuebingen" (doi:10.1371/journal.pone.0200931, Materials and methods, paragraph 10).
-## SNIRF container notes
-- Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered.
-- `mne.io.read_raw_snirf` (MNE-Python 1.13.2) still does not open these files because of their content (a data type or chromophore set the released reader does not accept; see mne-tools/mne-python pull requests 14562 and 14608). h5py or a SNIRF library reads them; they pass the pysnirf2 validator.
+CC0-1.0, the licence stated by the DANS record. See `LICENSE`.
 
-## Probe layout and optode reconciliation (2026-12-02)
+## Ethics
 
-- **Physical layout vs BIDS placeholder optodes:** Per Hudak et al. (2018, doi:10.1371/journal.pone.0200931), recordings used a Hitachi ETG-4000 with two 3×5 probe sets containing **8 emitters and 7 detectors each** (16 physical sources and 14 physical detectors in total, yielding 22 channels per probe set = 44 channels).
-- **Missing emitter-detector mapping & channel midpoints:** The upstream DANS deposit (doi:10.17026/dans-xrk-hnhb) supplies 44 channel-level O2Hb columns and 44 channel-midpoint MNI coordinates (`sourcedata/dataverse_10.17026_dans-xrk-hnhb/PS1.txt` and `PS2.txt`), but no explicit channel-to-emitter/detector pair mapping or physical optode coordinates. Rather than inventing an unverified emitter-detector mapping or assigning channel midpoints to physical optodes, misleading `NIRSSourceOptodeCount: 44` / `NIRSDetectorOptodeCount: 44` fields were removed from `*_nirs.json`, `optodes.tsv` keeps `n/a` coordinates, and `optodes.json` / `channels.json` explicitly document `S1..S44` and `D1..D44` as synthetic per-channel placeholders required by BIDS-NIRS.
+The paper states: "The study (434/2010BO1) was approved by the local Ethics Committee of the Medical Faculty of the University and University Hospital of Tuebingen and conducted according to the ethical guidelines and principles of the international Declaration of Helsinki in its latest version."
+
+## Citation
+
+Please cite the DANS dataset and the paper above.

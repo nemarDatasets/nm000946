@@ -1,38 +1,53 @@
-1.0.17 2026-12-11
-  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
-  - Cure .gitattributes, regular-Git BrainVision headers, and 4-file derivatives/neuralreport/ QC.
+1.0.18	2026-12-25
+  - *_nirs.json: conversion notes (FactsProvenance) moved to code/facts.json, which already held them.
+  - Earlier entries name removed files in words instead of paths.
+  - README rewritten to describe the files in this version: it no longer describes the original source files (removed on 2026-12-25); the probe layout section separates the 44 channel placeholders from the 16 emitters and 14 detectors of the published montage.
+  - OptodeLayoutNote in *_nirs.json: the channel-midpoint tables are named as files of the DANS release, not as files of this dataset.
+  - README: new Units section with the stated unit, the comparison with the source tables and the meaning of the quality-check flag; new File layout section.
+  - SourceDatasets: Version 2.1 added.
+  - Entries 1.0.16 and 1.0.17 corrected: this dataset has no BrainVision files, and no quality report was added in those versions.
+  - code/: local paths and contact addresses removed; code/README says that the original files must be downloaded first.
+  - LICENSE: official CC0-1.0 text.
+  - derivatives/neuralreport/ added: signal quality report.
+  - No recording, channel table, optode table or event table changed.
 
-1.0.16 2026-12-11
-  - Cure .gitattributes, regular-Git BrainVision headers, and 4-file derivatives/neuralreport/ QC.
+1.0.17	2026-12-11
+  - 2026-12-25 NEMAR admin edit: removed the original source files; no recording, channel or event file changed.
+  - Added .gitattributes.
 
-1.0.15 2026-12-05
+1.0.16	2026-12-11
+  - Added .gitattributes.
+
+1.0.15	2026-12-05
   - README: n_sources/n_detectors comparison with the paper rewritten to say the 44 optodes.tsv rows are per-channel placeholders, not physical optodes.
   - reworded 1 stale Name-change line(s) in CHANGES that named titles other than the current Name.
   - removed 1 README sentence(s) that claim archives/documents are shipped although none is tracked.
   - generated factual overview section from dataset metadata.
   - Version in dataset_description.json set to 1.0.15 (was 1.0.14).
 
-1.0.14 2026-12-02
+1.0.14	2026-12-02
   - Reconciled probe/optode metadata against published methods (10.1371/journal.pone.0200931: two 3x5 probe sets with 8 emitters and 7 detectors each = 16 sources, 14 detectors, 44 channels): removed misleading NIRSSourceOptodeCount=44 and NIRSDetectorOptodeCount=44 from all 19 *_nirs.json sidecars and added optodes.json, channels.json, and README reconciliation distinguishing channel midpoints (PS1.txt, PS2.txt) and synthetic per-channel BIDS placeholders from physical optodes without inventing an unverified mapping.
-  - Removed README.pdf, draft_paper_functionally_disconnected.pdf, DL_DONE, easy-migration.zip, and redundant raw sub*.txt files from sourcedata/dataverse_10.17026_dans-xrk-hnhb/ while retaining channel-midpoint tables PS1.txt/PS2.txt.
+  - Removed README.pdf, draft_paper_functionally_disconnected.pdf, DL_DONE, easy-migration.zip, and redundant raw sub*.txt files from the source folder while retaining channel-midpoint tables PS1.txt/PS2.txt.
   - Removed stale no-licence and private-copy boilerplate.
 
-1.0.13 2026-12-02
+1.0.13	2026-12-02
   - Enrichment: SourceDatasets DOI bare.
   - Enrichment: README citation section.
   - Enrichment: README licence/ethics status.
   - Enrichment: README at-a-glance.
   - Enrichment: removed 4 doc/image files.
-  - Enrichment: removed stale file reference sourcedata/paper/10.1371_journal.pone.0200931.pdf from README.
+  - Enrichment: removed stale file reference the paper PDF from README.
   - Version in dataset_description.json set to 1.0.13 (was 1.0.12).
 
-1.0.12 2026-11-28
+1.0.12	2026-11-28
   - SNIRF files: unknown optode positions stored as NaN instead of placeholder numbers.
   - No data value was changed; README and *_nirs.json sidecars document the above.
-1.0.11 2026-11-28
+
+1.0.11	2026-11-28
   - DatasetType set to derivative: the release holds oxygenated haemoglobin (HbO) concentration changes, not measured light intensities. GeneratedBy now states what the source says about how the values were produced; README section 'Dataset type: derivative' added. No data file changed.
+
 1.0.10
-  - sourcedata/LICENCE-source.txt: removed the note that this copy is private and not a redistribution; the licence of the source permits redistribution
+  - the source licence note: removed the note that this copy is private and not a redistribution; the licence of the source permits redistribution
 
 1.0.9
   - Version 1.0.9 recorded in dataset_description.json; root LICENSE added (official CC0-1.0 text).
@@ -42,7 +57,7 @@
   - dataset_description.json: GeneratedBy no longer describes the conversion as made for a private copy.
 
 1.0.7
-  - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
+  - Removed the outdated README note saying that original files are not included under the original source files; signal data were not changed
 
 1.0.6
   - Intermediate title in an earlier revision, since superseded by the current Name: fNIRS neurofeedback training of prefrontal oxygenation in adults with ADHD (Hudak et al. 2018).
@@ -58,7 +73,7 @@
 
 1.0.3
   - Paper/report match (Bruno 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit 0dc4099d16e8; MATCH.md: fact by fact, deposit value, paper value, verdict, quote, source/page) and the README section "Paper and verification".
-  - sourcedata/paper/ added: 10.1371_journal.pone.0200931.pdf, 10.1371_journal.pone.0200931.txt, LICENSE.txt (CC-BY).
+  - the paper folder added: 10.1371_journal.pone.0200931.pdf, 10.1371_journal.pone.0200931.txt, LICENSE.txt (CC-BY).
   - dataset_description.json: EthicsApprovals added (only fields that were missing).
   - *_nirs.json: NIRSPlacementScheme added to 19 sidecar files (descriptive fields stated by the paper); no value from the data changed.
   - README Known issues: 2 disagreement(s) between the paper and the data recorded; the data were kept.
@@ -68,10 +83,10 @@
   - README Known issues (fix1108 lane, coordinator item 10): each recording is the concatenation of the participant's neurofeedback sessions (release README.pdf: 30 sessions of 32 min, 'All 30 sessions of NF were concatenated into single files'). Test numbers: time base verified (10 Hz stated; 548,468-657,234 samples = 15.24-18.26 h per file, mean 16.41 h = 30 x 32.8 min); trials per file 897-962 (32 per session: 12 activation, 12 deactivation, 8 transfer; 30 transfer blocks in 12 files, 28-29 in 7); session boundaries are not marked in the release and the recordings are kept unsplit (a split is listed for a decision). Data unchanged.
 
 1.0.1
-  - sourcedata/ added: the original release files from the upstream release (28 files, 4,281,022,753 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
+  - the original source files added: the original release files from the upstream release (28 files, 4,281,022,753 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (the notes on the source files).
   - code/ added: converter snapshot 1859ec7664, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
   - code/qc/ added: unit check FLAG (hbo: declared unit implies median SD 1.73e+03 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+3); declared unit implies median SD 1.97e+03 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+3)); channel layout CONSISTENT, 0 outlier recordings.
-  - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
+  - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into a derivatives folder.
 
 1.0.0
   - Initial private NEMAR copy.

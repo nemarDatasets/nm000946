@@ -26,10 +26,11 @@
   "SourceDatasets": [
     {
       "DOI": "10.17026/dans-xrk-hnhb",
-      "URL": "https://lifesciences.datastations.nl/citation?persistentId=doi:10.17026/DANS-XRK-HNHB"
+      "URL": "https://lifesciences.datastations.nl/citation?persistentId=doi:10.17026/DANS-XRK-HNHB",
+      "Version": "2.1"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1371/journal.pone.0200931).",
+  "HowToAcknowledge": "Please cite the original data release (https://doi.org/10.17026/dans-xrk-hnhb) and the associated paper (https://doi.org/10.1371/journal.pone.0200931).",
   "EthicsApprovals": [
     "The study (434/2010BO1) was approved by the local Ethics Committee of the Medical Faculty of the University and University Hospital of Tuebingen"
   ],
@@ -40,5 +41,5 @@
     "Deutsche Forschungsgemeinschaft (DE), STR 597/7-1",
     "Storz Medical AG"
   ],
-  "Version": "1.0.17"
+  "Version": "1.0.18"
 }

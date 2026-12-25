@@ -1,7 +1,7 @@
 {
  "cid": "doi:10.17026/dans-xrk-hnhb",
  "code": "census-2026-11-04c",
- "target_dir": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/raw/doi_10_17026_dans_xrk_hnhb",
+ "target_dir": "<workspace>/fnirs-bids-20261104/raw/doi_10_17026_dans_xrk_hnhb",
  "time": "2026-11-05T20:50:58Z",
  "recordings": [
   {
