@@ -1,7 +1,7 @@
 # Review packet: doi_10_17026_dans_xrk_hnhb
 
 - cid: doi:10.17026/dans-xrk-hnhb | family: txt | census format: txt | device: Hitachi ETG-4000 | licence: CC0-1.0 | census hours  | census participants 19
-- BIDS tree: <workspace>/fnirs-bids-20261104/work/doi_10_17026_dans_xrk_hnhb/bids
+- BIDS tree: <workspace>/fnirs-bids-20261104/workdir/doi_10_17026_dans_xrk_hnhb/bids
 - converter snapshot: <workspace>/fnirs-bids-20261104/code/046e289fd1/scripts/fnirs_bids (commit 046e289fd1)
 - dataset config: <workspace>/fnirs-bids-20261104/code/046e289fd1/scripts/fnirs_bids/configs/doi_10_17026_dans_xrk_hnhb.json
 
