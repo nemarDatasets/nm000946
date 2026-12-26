@@ -72,7 +72,6 @@
   - dataset_description.json: Funding added (5 entries), copied verbatim (funder and award) from the Crossref record of the dataset paper (doi:10.1371/journal.pone.0200931).
 
 1.0.3
-  - Paper/report match (Bruno 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit 0dc4099d16e8; MATCH.md: fact by fact, deposit value, paper value, verdict, quote, source/page) and the README section "Paper and verification".
   - the paper folder added: 10.1371_journal.pone.0200931.pdf, 10.1371_journal.pone.0200931.txt, LICENSE.txt (CC-BY).
   - dataset_description.json: EthicsApprovals added (only fields that were missing).
   - *_nirs.json: NIRSPlacementScheme added to 19 sidecar files (descriptive fields stated by the paper); no value from the data changed.
