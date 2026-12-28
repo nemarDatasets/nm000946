@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Functional near-infrared spectroscopy Neurofeedback in ADHD",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings of oxygenated haemoglobin (O2Hb) from 19 adults with ADHD who completed neurofeedback training of the prefrontal cortex. The data were recorded with a Hitachi ETG-4000 at 10 Hz across 44 channels. This BIDS-NIRS derivative converts the public DANS release to SNIRF unchanged, with trial triggers for activation, deactivation and transfer conditions.",
-  "methods_description": "Prefrontal fNIRS was recorded with a Hitachi ETG-4000 using two 3x5 probe sets (one per hemisphere; 44 channels, 10 Hz) while participants completed neurofeedback training. The released O2Hb values (mmol*mm) were written to SNIRF without filtering, resampling or rescaling.",
+  "description": "This BIDS-NIRS derivative dataset contains oxygenated haemoglobin (O2Hb) recordings from 19 adults with ADHD who completed fNIRS neurofeedback training of the prefrontal cortex. Data were acquired with a Hitachi ETG-4000 (44 channels, 10 Hz) and include trial triggers for activation, deactivation and transfer conditions. The values are the depositors' released concentration-change-times-path-length measures, converted unchanged to SNIRF from the original DANS release.",
+  "methods_description": "Recordings were made with a Hitachi ETG-4000 using two 3x5 probe sets (one per hemisphere; 8 emitters and 7 detectors each, 3 cm spacing), giving 44 channels sampled at 10 Hz. Each participant's sessions were joined into one file. Triggers mark activation, deactivation, and transfer trials. The released O2Hb values (mmol*mm) were written to SNIRF without filtering, resampling, or rescaling.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -16,17 +16,17 @@
       "term": "fNIRS"
     },
     {
-      "term": "neurofeedback"
+      "term": "Neurofeedback",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D058765"
+    },
+    {
+      "term": "ADHD"
     },
     {
       "term": "Attention Deficit Disorder with Hyperactivity",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D001289"
-    },
-    {
-      "term": "Neurofeedback",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D058765"
     },
     {
       "term": "prefrontal cortex"
@@ -62,20 +62,20 @@
       "funder_name": "Storz Medical AG"
     },
     {
-      "funder_name": "Deutsche Forschungsgemeinschaft",
-      "award_number": "FA361/21-1"
-    },
-    {
-      "funder_name": "Deutsche Forschungsgemeinschaft",
-      "award_number": "STR 597/7-1"
-    },
-    {
       "funder_name": "LEAD Graduate School & Research Network",
       "award_number": "GSC1028"
     },
     {
       "funder_name": "IZKF Tübingen",
       "award_number": "2115-0-0"
+    },
+    {
+      "funder_name": "Deutsche Forschungsgemeinschaft",
+      "award_number": "FA361/21-1"
+    },
+    {
+      "funder_name": "Deutsche Forschungsgemeinschaft",
+      "award_number": "STR 597/7-1"
     }
   ],
   "resource_type_general": "Dataset",
@@ -84,7 +84,7 @@
     "nirs"
   ],
   "sizes": [
-    "11.52 GB (63 files)"
+    "3.77 GB (20 files)"
   ],
   "formats": [
     ".html",
@@ -97,5 +97,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "d48dcd0af09461b6705eef2114a8e5f1c00ea4a02f1c22e491d1f8aec1ecf32b"
+  "source_hash": "3a20c28194bcc6cce60ce35655d7272ad51728298704e9b89cdb8ff06b85a375"
 }
